@@ -1,0 +1,555 @@
+{
+  "peru": {
+    "type": "Point",
+    "coordinates": [
+      -75.0458515,
+      -6.8699697
+    ]
+  },
+  "paraguay": {
+    "type": "Point",
+    "coordinates": [
+      -58.1693445,
+      -23.3165935
+    ]
+  },
+  "mato grosso do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -54.4794731,
+      -19.5852564
+    ]
+  },
+  "ecuador": {
+    "type": "Point",
+    "coordinates": [
+      -79.3666965,
+      -1.3397668
+    ]
+  },
+  "esmeraldas province, ecuador": {
+    "type": "Point",
+    "coordinates": [
+      -80.7461441,
+      -1.8483793
+    ]
+  },
+  "occupied palestinian territory": {
+    "type": "Point",
+    "coordinates": [
+      35.0494777,
+      31.5197847
+    ]
+  },
+  "california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -118.755997,
+      36.7014631
+    ]
+  },
+  "bay area, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -122.3558473,
+      37.7884969
+    ]
+  },
+  "rio linda, sacramento county, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -121.4593803,
+      38.6873975
+    ]
+  },
+  "san luis obispo, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -120.375716,
+      35.3540209
+    ]
+  },
+  "hayward, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -122.080796,
+      37.6688205
+    ]
+  },
+  "santa cruz county, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -121.99059,
+      37.050096
+    ]
+  },
+  "san mateo, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -122.3330573,
+      37.496904
+    ]
+  },
+  "northern california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -122.5425906,
+      40.4781958
+    ]
+  },
+  "massachusetts, united states": {
+    "type": "Point",
+    "coordinates": [
+      -72.032366,
+      42.3788774
+    ]
+  },
+  "los angeles, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -118.2427676,
+      34.0536923
+    ]
+  },
+  "san luis obispo county, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -120.375716,
+      35.3540209
+    ]
+  },
+  "gaza, palestine": {
+    "type": "Point",
+    "coordinates": [
+      34.3995428,
+      31.4662109
+    ]
+  },
+  "cordoba, argentina": {
+    "type": "Point",
+    "coordinates": [
+      -64.1834193,
+      -31.4166867
+    ]
+  },
+  "olivos, buenos aires, argentina": {
+    "type": "Point",
+    "coordinates": [
+      -58.4901197,
+      -34.5110708
+    ]
+  },
+  "northern california, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -122.5425906,
+      40.4781958
+    ]
+  },
+  "cardenas, tabasco, mexico": {
+    "type": "Point",
+    "coordinates": [
+      -93.7052292,
+      18.1693695
+    ]
+  },
+  "teapa, tabasco, mexico": {
+    "type": "Point",
+    "coordinates": [
+      -92.9729413,
+      17.6197305
+    ]
+  },
+  "san francisco bay area, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -122.3558473,
+      37.7884969
+    ]
+  },
+  "rosario do sul, rio grande do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -54.9179382,
+      -30.2527151
+    ]
+  },
+  "quarai, rio grande do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -56.4526576,
+      -30.3818093
+    ]
+  },
+  "dourados, mato grosso do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -54.812208,
+      -22.2206145
+    ]
+  },
+  "redon, ille-et-vilaine, france": {
+    "type": "Point",
+    "coordinates": [
+      -2.0842143,
+      47.6510682
+    ]
+  },
+  "alberdi, paraguay": {
+    "type": "Point",
+    "coordinates": [
+      -58.142486,
+      -26.1854132
+    ]
+  },
+  "kinshasa, democratic republic of the congo": {
+    "type": "Point",
+    "coordinates": [
+      15.3122511,
+      -4.32171
+    ]
+  },
+  "ciwandan, cilegon, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      105.9569764,
+      -6.0249517
+    ]
+  },
+  "pasteur, bandung, west java, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      107.5872369,
+      -6.8945201
+    ]
+  },
+  "sape, bima, west nusa tenggara, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      118.9759669,
+      -8.565908
+    ]
+  },
+  "tanjunguban selatan, bintan, riau islands, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      104.2291066,
+      1.0699596
+    ]
+  },
+  "pekalongan, central java, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      109.6761489,
+      -6.8905065
+    ]
+  },
+  "tanjung uban selatan, bintan, riau islands, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      104.2322679,
+      1.0680685
+    ]
+  },
+  "mengkiang, sanggau, west kalimantan, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      110.6331491,
+      0.2433725
+    ]
+  },
+  "livorno, tuscany, italy": {
+    "type": "Point",
+    "coordinates": [
+      10.3402239,
+      42.7902379
+    ]
+  },
+  "hannover, lower saxony, germany": {
+    "type": "Point",
+    "coordinates": [
+      9.7385532,
+      52.3744779
+    ]
+  },
+  "celle, lower saxony, germany": {
+    "type": "Point",
+    "coordinates": [
+      10.081052,
+      52.624056
+    ]
+  },
+  "lubeck bay, germany": {
+    "type": "Point",
+    "coordinates": [
+      10.9715186,
+      54.0775743
+    ]
+  },
+  "rostock, mecklenburg-vorpommern, germany": {
+    "type": "Point",
+    "coordinates": [
+      12.1400211,
+      54.0886707
+    ]
+  },
+  "wismar, mecklenburg-vorpommern, germany": {
+    "type": "Point",
+    "coordinates": [
+      11.4647932,
+      53.8909832
+    ]
+  },
+  "rugen, mecklenburg-vorpommern, germany": {
+    "type": "Point",
+    "coordinates": [
+      13.3882344,
+      54.4529015
+    ]
+  },
+  "greifswald, mecklenburg-vorpommern, germany": {
+    "type": "Point",
+    "coordinates": [
+      13.3815238,
+      54.095791
+    ]
+  },
+  "dresden, saxony, germany": {
+    "type": "Point",
+    "coordinates": [
+      13.7381437,
+      51.0493286
+    ]
+  },
+  "thailand": {
+    "type": "Point",
+    "coordinates": [
+      100.83273,
+      14.8971921
+    ]
+  },
+  "kulmbach, bavaria, germany": {
+    "type": "Point",
+    "coordinates": [
+      11.4581813,
+      50.1071246
+    ]
+  },
+  "parana river basin, argentina": {
+    "type": "Point",
+    "coordinates": [
+      -56.6011693,
+      -27.4210173
+    ]
+  },
+  "riesa, saxony, germany": {
+    "type": "Point",
+    "coordinates": [
+      13.308828,
+      51.3038241
+    ]
+  },
+  "weiden in der oberpfalz, bavaria, germany": {
+    "type": "Point",
+    "coordinates": [
+      12.1631636,
+      49.6752749
+    ]
+  },
+  "coburg, bavaria, germany": {
+    "type": "Point",
+    "coordinates": [
+      10.964561,
+      50.2582226
+    ]
+  },
+  "bad kissingen, bavaria, germany": {
+    "type": "Point",
+    "coordinates": [
+      10.0573261,
+      50.1974948
+    ]
+  },
+  "southern california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -118.2062682,
+      33.9510011
+    ]
+  },
+  "gaza strip, palestine": {
+    "type": "Point",
+    "coordinates": [
+      34.43524,
+      31.5256543
+    ]
+  },
+  "nagoya, aichi prefecture, japan": {
+    "type": "Point",
+    "coordinates": [
+      136.8998438,
+      35.1851045
+    ]
+  },
+  "lat krabang, bangkok, thailand": {
+    "type": "Point",
+    "coordinates": [
+      100.7528643,
+      13.7223491
+    ]
+  },
+  "rayong, thailand": {
+    "type": "Point",
+    "coordinates": [
+      101.3705344,
+      12.7943716
+    ]
+  },
+  "argentina": {
+    "type": "Point",
+    "coordinates": [
+      -64.9672817,
+      -34.9964963
+    ]
+  },
+  "dalat, lam dong, vietnam": {
+    "type": "Point",
+    "coordinates": [
+      108.4572089,
+      11.9082632
+    ]
+  },
+  "sonoma county, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -122.8473388,
+      38.5110803
+    ]
+  },
+  "san francisco, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -122.4075201,
+      37.7879363
+    ]
+  },
+  "white scar caves, yorkshire, united kingdom": {
+    "type": "Point",
+    "coordinates": [
+      -2.4426519,
+      54.1658078
+    ]
+  },
+  "warwick, rhode island, united states": {
+    "type": "Point",
+    "coordinates": [
+      -71.4586114,
+      41.6992717
+    ]
+  },
+  "cimbebasia, windhoek, namibia": {
+    "type": "Point",
+    "coordinates": [
+      17.0809512,
+      -22.630411
+    ]
+  },
+  "sacramento, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -121.493895,
+      38.5810606
+    ]
+  },
+  "casapalca, lima, peru": {
+    "type": "Point",
+    "coordinates": [
+      -76.238107,
+      -11.6511419
+    ]
+  },
+  "san gaban, puno, peru": {
+    "type": "Point",
+    "coordinates": [
+      -70.4087141,
+      -13.5396038
+    ]
+  },
+  "villa oliva, paraguay": {
+    "type": "Point",
+    "coordinates": [
+      -57.8575555,
+      -26.0161506
+    ]
+  },
+  "piura, peru": {
+    "type": "Point",
+    "coordinates": [
+      -80.333333,
+      -5.0
+    ]
+  },
+  "lima, peru": {
+    "type": "Point",
+    "coordinates": [
+      -77.0305912,
+      -12.0459808
+    ]
+  },
+  "camana, arequipa, peru": {
+    "type": "Point",
+    "coordinates": [
+      -72.833333,
+      -16.416667
+    ]
+  },
+  "dourados, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -54.812208,
+      -22.2206145
+    ]
+  },
+  "sawang, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      96.8854302,
+      5.062325
+    ]
+  },
+  "banjar regency, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      114.6307596,
+      -3.3559241
+    ]
+  },
+  "bima, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      118.762474,
+      -8.5647631
+    ]
+  },
+  "dompu, west nusa tenggara, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      118.3312161,
+      -8.5164771
+    ]
+  },
+  "bayreuth, bavaria, germany": {
+    "type": "Point",
+    "coordinates": [
+      11.5743543,
+      49.9446345
+    ]
+  },
+  "cairo, egypt": {
+    "type": "Point",
+    "coordinates": [
+      31.2357257,
+      30.0443879
+    ]
+  }
+}
