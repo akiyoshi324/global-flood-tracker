@@ -1,6 +1,6 @@
-# Global Flood Tracker ($0 Serverless Pipeline)
+# Global Flood Tracker
 
-世界中の洪水ニュース・災害報告書を毎日1回自動収集し、Natural Earth (`ne_10m_admin_1_states_provinces`) の空間結合で厳密な `adm1_code` を付与する完全無料パイプラインです。
+世界中の洪水ニュース・災害報告書を毎日1回自動収集します。
 
 ## アーキテクチャ
 1. **Route A (0トークン)**: GDACS RSS の座標・BBox をそのまま Natural Earth ポリゴンと空間結合。
