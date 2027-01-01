@@ -3,7 +3,7 @@ name: Daily Global Flood Tracker
 on:
   schedule:
     # 毎日 UTC 00:00 (日本時間 09:00) に自動実行
-    - cron: "15 2 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch: # 手動テスト実行用
 
 permissions:
