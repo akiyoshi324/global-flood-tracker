@@ -1,160 +1,50 @@
 [
   {
-    "location": "Olivos, Buenos Aires",
-    "adm1_code": "ARG-1295",
-    "country": "Argentina",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10SmtQV0VmTmc0VXdwa3J4NmZDU1Rtb2pCQ3hnRkViZEVmVC1lZEM1WDRlcXFHUlhzaTRYM0xHa2FOMmZtWndNZ1Q5UGViTktFUUV2ZGJMNmFvd2xzakVQbzBzX0lGdG1PUjJDM0JUajNFXzZJT3h0c0R3?oc=5",
-    "ne_iso_3166_2": "AR-B",
-    "ne_admin1_name": "Buenos Aires",
+    "location": "Newcastle, New South Wales",
+    "adm1_code": "AUS-2654",
+    "country": "Australia",
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEtiaEd2c2FMNEc5WTNjNWRiSGhXU19FNE03YnpwWnFtczRtc1VJWTRMNnhELV9SVDU2Y2hCQ2pZQ3pWSEtFRTMydk94QU90Q1ZBRTdIUWJpTndCamJRMUs2WUwxY3N4ZXZRWWNUY2RRUGI3U1NaeS05T1VleGFSalhZNUxqTkN1VkhPRU9VdHJBcnhDYVFSRWp5UjY2QlFwdEpkUGNlcmxSQXZoQ0tqbHF3WkdjMXJHTE4zSDZn?oc=5",
+    "ne_iso_3166_2": "AU-NSW",
+    "ne_admin1_name": "New South Wales",
     "sources": [
-      "https://news.google.com/rss/articles/CBMiekFVX3lxTE10SmtQV0VmTmc0VXdwa3J4NmZDU1Rtb2pCQ3hnRkViZEVmVC1lZEM1WDRlcXFHUlhzaTRYM0xHa2FOMmZtWndNZ1Q5UGViTktFUUV2ZGJMNmFvd2xzakVQbzBzX0lGdG1PUjJDM0JUajNFXzZJT3h0c0R3?oc=5"
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEtiaEd2c2FMNEc5WTNjNWRiSGhXU19FNE03YnpwWnFtczRtc1VJWTRMNnhELV9SVDU2Y2hCQ2pZQ3pWSEtFRTMydk94QU90Q1ZBRTdIUWJpTndCamJRMUs2WUwxY3N4ZXZRWWNUY2RRUGI3U1NaeS05T1VleGFSalhZNUxqTkN1VkhPRU9VdHJBcnhDYVFSRWp5UjY2QlFwdEpkUGNlcmxSQXZoQ0tqbHF3WkdjMXJHTE4zSDZn?oc=5"
     ]
   },
   {
-    "location": "Cordoba",
-    "adm1_code": "ARG-1299",
-    "country": "Argentina",
-    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY2hVRmZ3QTFQbmZZaHdoQ2gyZzRILXdQUktoS3ZHVUxjNzZyYlpYOXN2VHVta1M2VmhaWGhFZTNpelRrWWhIZXVUczRtYW5SQ0hjbzJMUXZQQmRpWXlJMXotS1Y1MUcyZ2E5aE1PaXk3RG1kZWZFcU15aFNrVmw5NUtUc3RNSUFfZnRXd2xHLUlmMkU2cVBzNFNKalhsVUtZVUhqSXhYZ1VtR280R0tLTkQ1b29DR2lWSkN4VUlMZzJxcDRUX2JnLdIBzgFBVV95cUxOZWZCN2RMN3VXMGtJRnlxdVJZcGF3ZlpfalA3X3hKT29GMWtWQ3RNZUstdVZGQ0N4T05qSlROTGhkNGxXdldYSncweC1uUlF0RGJ1VzVkai14QXVPb3BCdXFKYnhYQ18wdThsTWpwRzI3MVhhV19PTXBkQ0RJdU5IUnRUQk1lWk1YM1dXWE5wUkI4TzdCbDVjT3VzMXZyTDQzWVZ6d19kZ2duVzVRc25rMEV0dGtrQ1F1Y0xKUldpVWxxWlEwNmtkSkpIUzEydw?oc=5",
-    "ne_iso_3166_2": "AR-X",
-    "ne_admin1_name": "Córdoba",
-    "sources": [
-      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY2hVRmZ3QTFQbmZZaHdoQ2gyZzRILXdQUktoS3ZHVUxjNzZyYlpYOXN2VHVta1M2VmhaWGhFZTNpelRrWWhIZXVUczRtYW5SQ0hjbzJMUXZQQmRpWXlJMXotS1Y1MUcyZ2E5aE1PaXk3RG1kZWZFcU15aFNrVmw5NUtUc3RNSUFfZnRXd2xHLUlmMkU2cVBzNFNKalhsVUtZVUhqSXhYZ1VtR280R0tLTkQ1b29DR2lWSkN4VUlMZzJxcDRUX2JnLdIBzgFBVV95cUxOZWZCN2RMN3VXMGtJRnlxdVJZcGF3ZlpfalA3X3hKT29GMWtWQ3RNZUstdVZGQ0N4T05qSlROTGhkNGxXdldYSncweC1uUlF0RGJ1VzVkai14QXVPb3BCdXFKYnhYQ18wdThsTWpwRzI3MVhhV19PTXBkQ0RJdU5IUnRUQk1lWk1YM1dXWE5wUkI4TzdCbDVjT3VzMXZyTDQzWVZ6d19kZ2duVzVRc25rMEV0dGtrQ1F1Y0xKUldpVWxxWlEwNmtkSkpIUzEydw?oc=5"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "ARG-1300",
-    "country": "Argentina",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "AR-K",
-    "ne_admin1_name": "Catamarca",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "ARG-1301",
-    "country": "Argentina",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "AR-Y",
-    "ne_admin1_name": "Jujuy",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "ARG-1303",
-    "country": "Argentina",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "AR-A",
-    "ne_admin1_name": "Salta",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "ARG-1306",
-    "country": "Argentina",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "AR-H",
-    "ne_admin1_name": "Chaco",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "ARG-1307",
-    "country": "Argentina",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "AR-P",
-    "ne_admin1_name": "Formosa",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "BOL-1291",
-    "country": "Bolivia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "BO-C",
-    "ne_admin1_name": "Cochabamba",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "BOL-1292",
-    "country": "Bolivia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "BO-H",
-    "ne_admin1_name": "Chuquisaca",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
+    "location": "Green flood alert in Peru",
     "adm1_code": "BOL-1936",
     "country": "Bolivia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
     "ne_iso_3166_2": "BO-L",
     "ne_admin1_name": "La Paz",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     ]
   },
   {
-    "location": "Green flood alert in Bolivia",
+    "location": "Green flood alert in Peru",
     "adm1_code": "BOL-1937",
     "country": "Bolivia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
     "ne_iso_3166_2": "BO-O",
     "ne_admin1_name": "Oruro",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     ]
   },
   {
-    "location": "Green flood alert in Bolivia",
+    "location": "Green flood alert in Peru",
     "adm1_code": "BOL-1939",
     "country": "Bolivia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
     "ne_iso_3166_2": "BO-P",
     "ne_admin1_name": "Potosí",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     ]
   },
   {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "BOL-1940",
-    "country": "Bolivia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "BO-S",
-    "ne_admin1_name": "Santa Cruz",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "BOL-1941",
-    "country": "Bolivia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "BO-T",
-    "ne_admin1_name": "Tarija",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Mato Grosso do Sul; Dourados",
+    "location": "Mato Grosso do Sul; Nioaque; Dourados; Fátima do Sul; Itahum",
     "adm1_code": "BRA-600",
     "country": "Brazil",
     "source_url": "https://reliefweb.int/report/brazil/bra-inundacion-12-2026-lluvias-intensas-e-inundaciones-en-mato-grosso-do-sul-2026-12-30",
@@ -162,98 +52,92 @@
     "ne_admin1_name": "Mato Grosso do Sul",
     "sources": [
       "https://reliefweb.int/report/brazil/bra-inundacion-12-2026-lluvias-intensas-e-inundaciones-en-mato-grosso-do-sul-2026-12-30",
-      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU252SmJlQThJOW9JQ3FEQTl3THpXRXZVM2VDNFFaZ2tZcy00blZOX1Y5MkJmWnpKS0FfYmRsQldaUDZFdlhVa3puRUkwbjV5anExMXhKSWtCdkNaclhHcVV4REp1dFFWcVFGR0lHMVRObDBnVVdaQ1Vra2ppOS1Sa19YOWdzNXBFVThNZWtEN0szT2czUUZfelh5cFIzTHBMbDM2aUlBbFhpdHQ2eWVQTWZlVkc0ejZGT3V5UmJkelQ?oc=5",
-      "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXF1N091dGxCYXNUVnVsU0dXVllYV1hVRVUxd1BXckJTWXd4aXFuTElfN3d1ZV9EQ0VJa3dGOHk4NkhYRU13X1pJcU9DSlhUUVR2R1RiX0t6Tk41VWdsaWFkVHZoWmZpUWowazNUM0c4MWVwVUx6M2c3cGx0S2pBbjhyMnlZNmE1RG1fb05oREtOR0o3WGQ0TDYzc19VZmQ0WnZ3OXFkMlV1YjVQajdRUnZvV2xvN0E?oc"
+      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNLUJUWDZzdlhFWmYxMnlqNndyTUJHZDItZkNHQmNyRG8xeDJlTFBoMllZWG0yUEU5akJ0TGNEc0hPZ1FtcmI0MmY3YnhGNUFjbzU1ZGJ3WkEtWmJ5VnJaOE1hQTBTUzFHdUlyWGkxZ0hjbjhzakx1dzZNWlg3eUl5TVoybUh0Uk5NeHRUSGxFOWJOcExaZ3BwRlo4YjhpQTk0ZHlaUUwza0tBRGtlSnhvSVd5cmpTWXhsSF",
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenRaT0pibDlpd1o3bE1Ea0JmRkVCQ3J0SldRMHViNmc2NU8wYTRvSl9ic1ZvNmhYS0xrUE1maUxBZ0ROS2xlYjBwaFlNbjRkQkh5QzV5dzRZQWh6LW9CWVRFb3B5VTU3a21HNVRUaXdCWTJjbUV3MGV5NGk0TGxqWldrWEtSLUxTQVdseE15SE5td04zX05WelJmQUQ1cGJfaWZPLWJMTldlMml5bFpWRXNn?oc=5",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEY2QzlPa096WVUyWV9zd1RtUnBCWlk1LXp5VmpOTkFjc185UUJKUmFLWFdsZXJwY1MwbjRxM3RPVUoxZ1ViQndfWFhlVVNhaUdwcE83ZUJ0aUNJUy1nUHZQemFCb19MM0w3MlZhakxJellKT204UlNVcWxXcDA2bzVxelZKdnNLVEJObkg4RkJWVG9yQ3pPWU9OaUhxRnpLS3ZhUWNlV3JQM3Qt0gGsAUFVX3lxTE1hMX",
+      "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN3FYN0R5YjVjWGVpN3J2VUg4cWRKczAtY3h1TnE2WDhZNWhOMlNNMU5WaDNJbldhSjU5T3NuTXpKQUZuWGlhQzBNdnZkeEgzaDRrTU1DbklIM2xKdHB0Rm9lemVOQTJzalB4MDZfVXlDRFB4ZjlPSjREX3J3S3JNdnJfUjhWRHFkMXNIV09NMWdWV3MzN010eWpHcFhCeVJYWWVvUm5UcjlhbU5OSmtLUmhKTVpJQVJKRm",
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WSzdod2lQb0YwMnNnbVNVQURSZmhXalVZUWxnUGFTVWpXUHJyUFlKRFFSdzFsZTBMdmo3UHlvQjhYNnc2UFZjMHJBaDlvSFpKWDhHQmdDdlpMbVc3NEpqNmZCVGIyRzZKeUw2ag?oc=5"
     ]
   },
   {
-    "location": "Rosário do Sul, Rio Grande do Sul; Quaraí, Rio Grande do Sul",
+    "location": "Uberlândia",
+    "adm1_code": "BRA-601",
+    "country": "Brazil",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1hNRnRoVXhzZkpMOF9Da3lrT01pRGg2c3FraVFNYm9xQzYtTjFJUC1RbnZtczJLSnZoSzFpTmU1b3hnQ0M5NmtJbEttTXZINDBkdWtNNDl0WExvazg2Sk0yUTF0b1dVSURSNzNaYTVicFZmbVV5N3N3QV9HekpZNjRiblpMRktqRFdmU2FEc3BJbzMtMjNxcnJIdUtFX3VFeWFDMTMzaWJUT1ZRRGFjbk1heVFmVF9YRX",
+    "ne_iso_3166_2": "BR-MG",
+    "ne_admin1_name": "Minas Gerais",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1hNRnRoVXhzZkpMOF9Da3lrT01pRGg2c3FraVFNYm9xQzYtTjFJUC1RbnZtczJLSnZoSzFpTmU1b3hnQ0M5NmtJbEttTXZINDBkdWtNNDl0WExvazg2Sk0yUTF0b1dVSURSNzNaYTVicFZmbVV5N3N3QV9HekpZNjRiblpMRktqRFdmU2FEc3BJbzMtMjNxcnJIdUtFX3VFeWFDMTMzaWJUT1ZRRGFjbk1heVFmVF9YRX"
+    ]
+  },
+  {
+    "location": "Cuiabá",
+    "adm1_code": "BRA-602",
+    "country": "Brazil",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWFOWGFjdmRld0Z6WFJhVkxKMnRhdkRjZ00xajBSbUZQR2h3djNpbUJCaFMzSVZIM2NlVTFPMUFhN2VBSUFhMHM4SndZMEZNU1hxNG5lVHRCaUdMdTZ6eTZENXdrenNBTUF0dlhjcFI1QU9WWVZ3UGY1dldzWHBWWWpHQXRDVlBDRFR6elQ5MjRtSVFYQnF4TnZhUHBuSFhsdUZsLURvNk1aNGs1TE9TQnpzYw?oc=5",
+    "ne_iso_3166_2": "BR-MT",
+    "ne_admin1_name": "Mato Grosso",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWFOWGFjdmRld0Z6WFJhVkxKMnRhdkRjZ00xajBSbUZQR2h3djNpbUJCaFMzSVZIM2NlVTFPMUFhN2VBSUFhMHM4SndZMEZNU1hxNG5lVHRCaUdMdTZ6eTZENXdrenNBTUF0dlhjcFI1QU9WWVZ3UGY1dldzWHBWWWpHQXRDVlBDRFR6elQ5MjRtSVFYQnF4TnZhUHBuSFhsdUZsLURvNk1aNGs1TE9TQnpzYw?oc=5"
+    ]
+  },
+  {
+    "location": "Manoel Viana, Rio Grande do Sul; Quaraí",
     "adm1_code": "BRA-612",
     "country": "Brazil",
-    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjU0OW1MUU5nS3RlWFg4SDhNN2hYX2c4ZTVVUlo1RWg1OTF5bDBHTEFMLVd5bEZTaXcycUFXOXktZHFEZXd6Z1M1WnFzd1BBbGJMTkM5YXNqTnhsSWtZemlqTUpaaUVJUXA5dDExUWo5X0J5cnF0UE9EaGp6ZVE5LVRVX21TcE9lYmlmdnRSMlNvNXlEc3Z5Q0hOUkVGOXl0ZFRVOXFJcnRlTUJET3N6NWMtb211V1lXRWk2YXA3MVFUTV9uY29wMjlSdjVtdkxTak9EY3ZPb3FuOW95T3c?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2o0X1VOcnNsQVBRemxsaWlwMjJrRVg3R3lldXRhZXd5RzJFdjVCeG9TRzFaWFhoZ21aRVh2OUZEM01yN1lST1JGd1dTdTJpdzhubUljZnpFQjNWTTlzbG9JeTR2TVBSTHJSdDByTUdzeGxCbFVPYzJwSTUzWWhhU0FTTWpfaVlCYWlVYmI5SjVQZW5xUVpOWFlqUzl6V043WWkzbGVQVUpZVExXVkpv?oc=5",
     "ne_iso_3166_2": "BR-RS",
     "ne_admin1_name": "Rio Grande do Sul",
     "sources": [
-      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjU0OW1MUU5nS3RlWFg4SDhNN2hYX2c4ZTVVUlo1RWg1OTF5bDBHTEFMLVd5bEZTaXcycUFXOXktZHFEZXd6Z1M1WnFzd1BBbGJMTkM5YXNqTnhsSWtZemlqTUpaaUVJUXA5dDExUWo5X0J5cnF0UE9EaGp6ZVE5LVRVX21TcE9lYmlmdnRSMlNvNXlEc3Z5Q0hOUkVGOXl0ZFRVOXFJcnRlTUJET3N6NWMtb211V1lXRWk2YXA3MVFUTV9uY29wMjlSdjVtdkxTak9EY3ZPb3FuOW95T3c?oc=5",
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSTF2LXpBZFBNeXppd1dHNVNWOGFWS05NM2VXOFBEU0pDaUU3RW5wRnRLcW1VelMtTjhadGpKUncwTThKNXdNVXdibWhEOGp6dlNyLWJsNmhSNE5VUWprYjd6WTd0NjNzdG1rdEhGNGFpUjR3OTB6UHdBOUZvSll3LW90aHAzX2ZERWRCYXlWVXlxY2kxMTg1aEgzY3NVNTJhLW9aMDAwamR4SnA0eWtLaW8zb0RSVXRSRWoySExMeW1HZw?oc=5"
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2o0X1VOcnNsQVBRemxsaWlwMjJrRVg3R3lldXRhZXd5RzJFdjVCeG9TRzFaWFhoZ21aRVh2OUZEM01yN1lST1JGd1dTdTJpdzhubUljZnpFQjNWTTlzbG9JeTR2TVBSTHJSdDByTUdzeGxCbFVPYzJwSTUzWWhhU0FTTWpfaVlCYWlVYmI5SjVQZW5xUVpOWFlqUzl6V043WWkzbGVQVUpZVExXVkpv?oc=5",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDZHaUlDSWw1V1dYUnNSdFJGRjZrT3BZVG1TUW5DODJ5QzBIQzREektxMUVraDd6ekdjZkRDZVlUM1B4Wjdub3VSYVBqWGllbzZyd081ZlpmbWtDaEdIVkxnZ0owZ21yYUgyZFozQms1SDRTLWY0Qk5lOGdVOEdDS3BLY0pnZEEwQVYtbUdDd1o5MlhpRGlvVW8td2IydVZiMzFXSzdTQnlmcWJiNS1WZ014THg?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcmZmR2xvWVhaZkc3bzhYLV9SRklkSTh5VVkwLS1tRUZWME1zN1hVVDlNR181dDlnS0ZkRnlyZ2FLeEpFanY5X25oeUZGRFpUQjFVVnMwQkRjdGhxVmlXakhhYmYwaVVrbmhxSnBPb3NZNTc5UmkzRlZNUzVYMUFHYlpWbWFxX3Z6bmxaMmFScjdJYTA4ajFqZjZzQzg1ZjM2dHprcXloN2xpMmJCYkNrNEVsMU5wYmdPVG",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeV9CV0Z2b2FXeE1mNUMyQ0pPY00zaHQ0R3lQWkRRelVtdm44di1hRXJTdzZ2amRFUER3ekdXWWlEZWItZDNtUVp5MWUtN2dlbmZranhnZVNKWUlrczB1TFdGRU51TmhDQXpTWG5fUXRRMVE2UHpHcl9paW1OZzlNcFc5d0c4dFR4YVBNeldlNVpzQXphS3BYVERoS3NTcTNwWnRiQkZsUFREX3pSeU0xNFZKSlJZalNfQz"
     ]
   },
   {
-    "location": "Green flood alert in United States",
-    "adm1_code": "CAN-682",
-    "country": "Canada",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "CA-ON",
-    "ne_admin1_name": "Ontario",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
-    ]
-  },
-  {
-    "location": "Green flood alert in United States",
-    "adm1_code": "CAN-683",
-    "country": "Canada",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "CA-QC",
-    "ne_admin1_name": "Québec",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
-    ]
-  },
-  {
-    "location": "Green flood alert in United States",
-    "adm1_code": "CAN-684",
-    "country": "Canada",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "CA-NB",
-    "ne_admin1_name": "New Brunswick",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
+    "location": "Green flood alert in Peru",
     "adm1_code": "CHL-2693",
     "country": "Chile",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
     "ne_iso_3166_2": "CL-TA",
     "ne_admin1_name": "Tarapacá",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     ]
   },
   {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "CHL-2695",
+    "location": "Green flood alert in Peru",
+    "adm1_code": "CHL-2694",
     "country": "Chile",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "CL-AN",
-    "ne_admin1_name": "Antofagasta",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "CL-AP",
+    "ne_admin1_name": "Arica y Parinacota",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "CHL-2696",
-    "country": "Chile",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "CL-AT",
-    "ne_admin1_name": "Atacama",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     ]
   },
   {
     "location": "Kinshasa",
     "adm1_code": "COD-1884",
     "country": "Democratic Republic of the Congo",
-    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZWpINXlDMzJFbmVFc1lrZG0yVzBkTDBpdlFkUzczNXJ2VjRxSTd3cDBIWWxubXlnLWVYMXVFRTlXMEZkamFjWXRhcUQwdzVRa3VDQ1NhUk1oa1UwZnBfbkdCMXBERmx6QVhSQUJXQkFFT2J6OXhBRFV5cUtkNGpCWmVKSG1UMFlqUmhLRGxXb0xZOERXbXlkZEUwUk8wdnB3Sm9ScnJn?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjFtTjVmUnhWUXpRRDNHTnkyMXRqMjlmRTlwNEptTERWczZtdEZjR2FPS3VwOHRhdDF2WmtyMi1DUHJGNTNiQzlOdE04Q1dEVEhsb0hjaXJIcC1TeXpJc19jdzFzakF4TVZaaWdZZzJmWHdha3d4TlROVmFDWVRUSG9zNW9FTGxiNy1SemliNzlIeTRqbU9rbXh6eHdERzlNWjF0OVgzRmJCNWZTRVpZNFhJM0I2d3M?oc=5",
     "ne_iso_3166_2": "CD-KN",
     "ne_admin1_name": "Kinshasa City",
     "sources": [
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZWpINXlDMzJFbmVFc1lrZG0yVzBkTDBpdlFkUzczNXJ2VjRxSTd3cDBIWWxubXlnLWVYMXVFRTlXMEZkamFjWXRhcUQwdzVRa3VDQ1NhUk1oa1UwZnBfbkdCMXBERmx6QVhSQUJXQkFFT2J6OXhBRFV5cUtkNGpCWmVKSG1UMFlqUmhLRGxXb0xZOERXbXlkZEUwUk8wdnB3Sm9ScnJn?oc=5",
-      "https://news.google.com/rss/articles/CBMingFBVV95cUxQd05rTE5NdXEwTTdzM3YwcnRsd0gzbTB1bGZYNWh3aGFqMElaZHVQbEhVZ242Q2hPNl9iRVBDekUtZzNySWExT0pIU21uaHZSOWlxbEs1bjRwNDRSTUtpSG1oVjlydlo2T0d4RDV5NzNhVkY3d3l6MG51NGVWY1J4bS1zRnd5aTk0Q2V4SGtnZ2tCVW9DcjZwbnZvbnMydw?oc=5"
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjFtTjVmUnhWUXpRRDNHTnkyMXRqMjlmRTlwNEptTERWczZtdEZjR2FPS3VwOHRhdDF2WmtyMi1DUHJGNTNiQzlOdE04Q1dEVEhsb0hjaXJIcC1TeXpJc19jdzFzakF4TVZaaWdZZzJmWHdha3d4TlROVmFDWVRUSG9zNW9FTGxiNy1SemliNzlIeTRqbU9rbXh6eHdERzlNWjF0OVgzRmJCNWZTRVpZNFhJM0I2d3M?oc=5",
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb0VDNk5hTnJWMi1KZGkxQkVPOFNyQVFrY05NTkZ2YzFBbDFvYjA2WXo3NjhRLU5CNUZHU2g0d0YyaGxjVWlUMjlwMXhDcFhKejBvQS1MSUhDeE43NkxETzBHOHptRjZTLXBSbHRqLWdHYWMxbUREQ3FtdFZESVFoOUoyRWVseXlHdzl5UzM5YUZRaTZ0VmppRHA5UUZpSDhvR0hFamZqRlVGSi1hWVNjbkhB?oc=5"
+    ]
+  },
+  {
+    "location": "Manabi",
+    "adm1_code": "ECU-1282",
+    "country": "Ecuador",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUtQb0pVS0c2cEtJRm5ET2FYRGJwRkNpMHBGMWFoQTRSOW16N1A4Y09IMlM1bzJWc1JrMFdwNy11QmtrV3VpRVF6cXV6Y0M2azdOS2xWb2k2RmlZSndyS0VvRU1pOWJhUmhYeV93X1I1Rl96SjJxcGt0UnF2aGlPZWtYQ3FKa0ZtamprQXhnYzVOakVIT0YxRm8yUzBOUWk2SmRXWFNHLUF3b2NnRDZUaF9iY1c4eXg5VExvT2RlN0FJOUE?oc=5",
+    "ne_iso_3166_2": "EC-M",
+    "ne_admin1_name": "Manabi",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUtQb0pVS0c2cEtJRm5ET2FYRGJwRkNpMHBGMWFoQTRSOW16N1A4Y09IMlM1bzJWc1JrMFdwNy11QmtrV3VpRVF6cXV6Y0M2azdOS2xWb2k2RmlZSndyS0VvRU1pOWJhUmhYeV93X1I1Rl96SjJxcGt0UnF2aGlPZWtYQ3FKa0ZtamprQXhnYzVOakVIT0YxRm8yUzBOUWk2SmRXWFNHLUF3b2NnRDZUaF9iY1c4eXg5VExvT2RlN0FJOUE?oc=5"
     ]
   },
   {
@@ -268,153 +152,98 @@
     ]
   },
   {
-    "location": "Cairo",
-    "adm1_code": "EGY-1533",
-    "country": "Egypt",
-    "source_url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPVDNTS2JjMWRaaG5GTUN0Q0JKTy1KMnNMY0NmNUhUdWhUVnVnYnBYNlYxdUd0Q09vazR1S1F0czRITzlUYnVYaG9WcDI1ZTB1X3NFdjM3cm9udDVFZk5BX2VFVHE5T2VhS1U3SkxxUmNOWmpKTUo3ZGxSR0NCWWVGRm9VVzN3eWNNTnFmS3hRdlVrZXZGbU9hNklNTDFCNV9nTHJLaC00blBCeUNNMW1aaVZwTENoTnpwdXJKQURULVIxOHFhUjVkTU5oN2k4RnFtR2VUN0Q1SFpmbDF2ZmR0YjRoSGtBczNLN0lUdlA5d3hJQVNhdW8wVXY0ZE5UeVp4WjZxMHV6ZXZ3Qm1ZcHBPeVJrY1dKbk5RYnlGRFJ0aW5NS0xwZkIyRzAwQ05admVQbXBmNmhNWDFtWEhhY2tBNGZDMW5CUU9UUUZ6R2VBUEhzTS1oQW1xUU5Yd2tmR3NMQ1hfbV9uYld1Z0FoRUpMNjkydVFyUEQ4bEFjZG0zSGJ5NzkzYmhKZUpYLXY3Q0RwNnE3cWgzNXNEOTZWUW9EWHlTSm13dw?oc=5",
-    "ne_iso_3166_2": "EG-C",
-    "ne_admin1_name": "Al Qahirah",
+    "location": "Périgueux, Dordogne",
+    "adm1_code": "FRA-5286",
+    "country": "France",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWW9teGVxTEFRdWVaRElHZ2FHa0xHWXBCLUxZSFNhMlM2LUVpMlEyTmtRNDJfeE84UGpaLS1VenRIc2tKd04xdlpQV2xJTnlJRndXYlVyMWdyeWUwT3VVSFNZSVdsci1yN1pvUzBGalM0bEp1S0RsUWR5UW5oaGc1RDRwZm0xTVJXRUtjZjBtOHhmZG10VXRCTU1kVWxGdlpub2VJVHV6RlJiV1Vzbk9DRlVCcTFWblplaTQyS2ZSRTcwTmh3bm52bjgwMk5yRi1FWFhoRXYyZWxzLTZGYVp5THVoOTc?oc=5",
+    "ne_iso_3166_2": "FR-24",
+    "ne_admin1_name": "Dordogne",
     "sources": [
-      "https://news.google.com/rss/articles/CBMipgNBVV95cUxPVDNTS2JjMWRaaG5GTUN0Q0JKTy1KMnNMY0NmNUhUdWhUVnVnYnBYNlYxdUd0Q09vazR1S1F0czRITzlUYnVYaG9WcDI1ZTB1X3NFdjM3cm9udDVFZk5BX2VFVHE5T2VhS1U3SkxxUmNOWmpKTUo3ZGxSR0NCWWVGRm9VVzN3eWNNTnFmS3hRdlVrZXZGbU9hNklNTDFCNV9nTHJLaC00blBCeUNNMW1aaVZwTENoTnpwdXJKQURULVIxOHFhUjVkTU5oN2k4RnFtR2VUN0Q1SFpmbDF2ZmR0YjRoSGtBczNLN0lUdlA5d3hJQVNhdW8wVXY0ZE5UeVp4WjZxMHV6ZXZ3Qm1ZcHBPeVJrY1dKbk5RYnlGRFJ0aW5NS0xwZkIyRzAwQ05admVQbXBmNmhNWDFtWEhhY2tBNGZDMW5CUU9UUUZ6R2VBUEhzTS1oQW1xUU5Yd2tmR3NMQ1hfbV9uYld1Z0FoRUpMNjkydVFyUEQ4bEFjZG0zSGJ5NzkzYmhKZUpYLXY3Q0RwNnE3cWgzNXNEOTZWUW9EWHlTSm13dw?oc=5"
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWW9teGVxTEFRdWVaRElHZ2FHa0xHWXBCLUxZSFNhMlM2LUVpMlEyTmtRNDJfeE84UGpaLS1VenRIc2tKd04xdlpQV2xJTnlJRndXYlVyMWdyeWUwT3VVSFNZSVdsci1yN1pvUzBGalM0bEp1S0RsUWR5UW5oaGc1RDRwZm0xTVJXRUtjZjBtOHhmZG10VXRCTU1kVWxGdlpub2VJVHV6RlJiV1Vzbk9DRlVCcTFWblplaTQyS2ZSRTcwTmh3bm52bjgwMk5yRi1FWFhoRXYyZWxzLTZGYVp5THVoOTc?oc=5"
     ]
   },
   {
-    "location": "Gaza Strip",
-    "adm1_code": "GAZ+00?",
-    "country": "Gaza Strip",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfN1h4cktDUU50bTk3UGNKaWVNRXJNTTlIOU4xNFVVQkhmNDRsZkFrUW8zS1BfNjdaZGg3NDZpMGpCV3JWUGd2NWZvSEJlSVNVTzVhUDhZaEVKalZX?oc=5",
-    "ne_iso_3166_2": "PS-GZZ",
-    "ne_admin1_name": "Gaza Strip",
+    "location": "Gironde",
+    "adm1_code": "FRA-5295",
+    "country": "France",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTlIN3doRFdWT1o0TWZSQTVDXzZZcnlpQ3FITUtpWTE4cEp3ejQ2VmtoMzE2LWR5MlJvbThZZGFRRjBnVjc3UU1fY2hYRFRFa3VLM18tazZURnFBelkxalhhWkRZMnpkcnlONmttQXNBU1hqdkhRVTU3S1RmN01MNDhELUZEWjBqRHZHUVpWQQ?oc=5",
+    "ne_iso_3166_2": "FR-33",
+    "ne_admin1_name": "Gironde",
     "sources": [
-      "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfN1h4cktDUU50bTk3UGNKaWVNRXJNTTlIOU4xNFVVQkhmNDRsZkFrUW8zS1BfNjdaZGg3NDZpMGpCV3JWUGd2NWZvSEJlSVNVTzVhUDhZaEVKalZX?oc=5",
-      "https://news.google.com/rss/articles/CBMisANBVV95cUxPUndRX2ZDQWdlWGt6REk5QWd6OFNSY1NIZUQ3cjNBTUVudnJ6UVJfRVZlTEJUa0xmbGs2OUFXNUppSXFhYjZtdXROU01LZnZCTmVlZGRuekRYbWlQUTZzallsdGZSd1Exb0NPY0JwQWl2Y1J4aWNOT0ZIYlNGQl9WbE1JdzNrdnlNbXVvLVFvWDB2XzFOMjIxMzJkUkc4eGhOZkZRZ3RFbWdPR3JycG1mTmVNcmZsRnV4T1FCV09ibVZDc2hpQmdONjRtVTZqdHl4T1EyMkxRRGEyM2paRkU4ak1WNFhPQ3pTNzJ2a0M4ZEFOZklQeS1YY1d5cVVyYU1rdHI0UngzNmpKNmFzS2lUMkhydEoyQjN3SEtDWEJUM2ctd2hLRDJYUTNfWjRkZHBVb0dQNHp5VzQ2Sjl4cE9HcW42aXQybHo3NmMzRUdka18wbWVNVG51VUlEYi1XZ1VxeEw0QkFNaVpHdXQyS3hGNHBmVGZEZ2Fsd0Ntd29jVURLT3gyVXJSY2QyV0xjSXREY3dFdXN1SklrTEJpQWdnUENwbjZHNTVGRVdXY0tTb1E?oc=5",
-      "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IZUNKd1hEbnh4NUt4b0oxcF90LUQxbjFjcnlMSGVNd2tZbm9obkZ4NDJzM1k5eFM4ZXN0ODQ2VXp5bGFXakx5cHjYnAtUHpwSzE1RUtrTjR6b2M0dVVaUHN1NTZFRENQRzJkdU8xWVA0MWc?oc=5"
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeTlIN3doRFdWT1o0TWZSQTVDXzZZcnlpQ3FITUtpWTE4cEp3ejQ2VmtoMzE2LWR5MlJvbThZZGFRRjBnVjc3UU1fY2hYRFRFa3VLM18tazZURnFBelkxalhhWkRZMnpkcnlONmttQXNBU1hqdkhRVTU3S1RmN01MNDhELUZEWjBqRHZHUVpWQQ?oc=5"
     ]
   },
   {
-    "location": "Hannover, Lower Saxony; Celle, Lower Saxony",
-    "adm1_code": "DEU-1576",
-    "country": "Germany",
-    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU19hNHRjMEZfN0JYVnRjR3k1RTBXeDdCd2xkRFJkNlJscE9rRmlDalFmRWpDbGZuc2lHYVpYWktQemx2d01UeE8tdmRvUnF6VjFWMktYb2VWUGxNYUZtX0ZoSzl6TWtGRWc2c0FGWjBXWVlvcHBZMzdBQmltTldBY1hxUS13UUlTNVc2bjhsLXptVTFFNXdsNTBydl9zcU9iTGJIbE5IZnR5QmJ5dFpWUjdvV2xZX2tWQnRXdE9nYmJlNWPSAd8BQVVfeXFMTzhRYXVSbm5BMG9scF9RN0FDUE5MUThqOU5seEFYWm5KcHlNZXpXVnctTkdVaE5WY1YzNkNUbmFpLUdtR1N6T3hzMTE3SFdVRkVwTkJFRWVNZkZFVS0tdFRBQXhtUVJ4TEpiUnEwanNxNk53S2dnNEdBcWFWVkc2ZTkyNWdlbG12Nk1fYWI5cFd1ZUExbzhuZmhqVFNjNTJneGxabVphSTRMUldqR2MzbDVJajFVd0F1amRMMzQwaTZEV3otOXBJWjF5THNQVE8tYi1oSUZzMlZFS3JLUVhkNA?oc=5",
-    "ne_iso_3166_2": "DE-NI",
-    "ne_admin1_name": "Niedersachsen",
+    "location": "Herault",
+    "adm1_code": "FRA-5307",
+    "country": "France",
+    "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQX182OXRsbFdUSmhuQ0JaRWQ4b3BjQm9pbzR5bW1lWFBxcWhtQUtoQl9wRUhKZHZBTi1uNlQyT2llTWMwT202N0N4ZUNmRHMxYzg4eFJOczM3ektkcXdDbHZNamgzNTY1TzVCdTNnd0FlWFpobV96d29TMVZsOTdKbXRZa05xMmJBZ0xibTloZUNGUVBZRmdRclRaX3ItNjhrekVzSXpoOTFRVGJwZ2IwNU8tYlpBdG9naWlGZVEtWS1SYWdvUmgtbVlzYzd0WWpXR0FrelpEeEM3OVVzdUlPQTJuZDQwNHFQN25TMHpwRU54aXBUamZPQjZUU2R1UktCSlZHM0NWTTA2dw?oc=5",
+    "ne_iso_3166_2": "FR-34",
+    "ne_admin1_name": "Hérault",
     "sources": [
-      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU19hNHRjMEZfN0JYVnRjR3k1RTBXeDdCd2xkRFJkNlJscE9rRmlDalFmRWpDbGZuc2lHYVpYWktQemx2d01UeE8tdmRvUnF6VjFWMktYb2VWUGxNYUZtX0ZoSzl6TWtGRWc2c0FGWjBXWVlvcHBZMzdBQmltTldBY1hxUS13UUlTNVc2bjhsLXptVTFFNXdsNTBydl9zcU9iTGJIbE5IZnR5QmJ5dFpWUjdvV2xZX2tWQnRXdE9nYmJlNWPSAd8BQVVfeXFMTzhRYXVSbm5BMG9scF9RN0FDUE5MUThqOU5seEFYWm5KcHlNZXpXVnctTkdVaE5WY1YzNkNUbmFpLUdtR1N6T3hzMTE3SFdVRkVwTkJFRWVNZkZFVS0tdFRBQXhtUVJ4TEpiUnEwanNxNk53S2dnNEdBcWFWVkc2ZTkyNWdlbG12Nk1fYWI5cFd1ZUExbzhuZmhqVFNjNTJneGxabVphSTRMUldqR2MzbDVJajFVd0F1amRMMzQwaTZEV3otOXBJWjF5THNQVE8tYi1oSUZzMlZFS3JLUVhkNA?oc=5",
-      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOelZqdzhWQVh6YlNXYzdRcHc5Q0cxS3ZwTXJTQTdKMkRyLXIxMlFWSG1sUlVKcTR4bVRfRldpVW85WjZfOFpIRGJlUm1uN2dwc2tuSXdlQmNwdWhZMnloVVNuYkl0M29XeW16alRZQUl3T0hGaTY4dUZNSlRpYURPekktRFI0WVJScmRmRmJvbEpYV1plWWx1R1JNbkVxV0RITlNQYW84WDBPY0NGWFR6T180elRBTFhOTW9IU3gyU1YzbDNFaUFXWGtYQm1aU0tDNmxOcHRVZzI5d9IB9gFBVV95cUxPdFZtLVNhZVlFRFRBWUZ1TnJMNkdOXzFGaVlQT3d2UGZrOW1JeXRmbHdjRjlJaUN5eWhLX1FoZi1UemtKOUZraGw5NHNNd3pZcWpBMjZ5N3hkcEMwQlpDZkhKTnNOc1oteml1MlVPdXRvdm9SZlZndTRTR2RRRm9zTVRBY3VXc3RlZ0Q1UWhDVzB4Mkp1MzM4cDJMOTZWY1N0NWYyYnZUcXRFbjVvWDgwbE91ZHlVMFN2YVlRTkdmdjduVDJPNzRsWjlmZlhYaFl5QVZxM0N0UG9YYW91Qkg1S3hrY3J5cnRjMTFGS1FjVncxVW1MVnc?oc=5"
+      "https://news.google.com/rss/articles/CBMiigJBVV95cUxQX182OXRsbFdUSmhuQ0JaRWQ4b3BjQm9pbzR5bW1lWFBxcWhtQUtoQl9wRUhKZHZBTi1uNlQyT2llTWMwT202N0N4ZUNmRHMxYzg4eFJOczM3ektkcXdDbHZNamgzNTY1TzVCdTNnd0FlWFpobV96d29TMVZsOTdKbXRZa05xMmJBZ0xibTloZUNGUVBZRmdRclRaX3ItNjhrekVzSXpoOTFRVGJwZ2IwNU8tYlpBdG9naWlGZVEtWS1SYWdvUmgtbVlzYzd0WWpXR0FrelpEeEM3OVVzdUlPQTJuZDQwNHFQN25TMHpwRU54aXBUamZPQjZUU2R1UktCSlZHM0NWTTA2dw?oc=5"
     ]
   },
   {
-    "location": "Bayreuth, Bavaria; Kulmbach, Bavaria; Weiden in der Oberpfalz, Bavaria; Coburg, Bavaria; Bad Kissingen, Bavaria",
+    "location": "Upper Franconia, Bavaria, Germany; Kronach, Bavaria, Germany",
     "adm1_code": "DEU-1591",
     "country": "Germany",
-    "source_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUG9UOTJUelFaU2lMeGU1OUVpdmVHM19iX2RjNDdXaFRZV2lPWE0yS3dpNkpfOXB5RHI1bHlNMER3ZFV1VzRQTWVPZnhyX21pZDFGY1pLczFodHltWDJ3cWxEdjBOZ3NiZ2lWMXl2MWtrRDNaTGZnb2sxVG0wUUo4WDZPNDN6TWotRUVsRjZtZkw4b0l5aF9Hb0MxYk9ORkRrVi1GanpBaWdybnNmX1E0dFZudU1iMjVtdzJWWlNvVm1hZnpVeWZTMWdDSVo4WkFPV294X1oxWDZicC1pTmNJNHJIOWU4WHFsSTZFNDYyb3lyWVJ2aE9taUpoXzM3UzVYZGRKUmpkallLVWVieUxnSw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONUJNemtoMVpBbWRBUXJYb3h4eVg5bWd3ZnpxVVpJN3FCcjJvSWJCbFZVS1U4S3dXZV9fZGxSeXBTdWlvam5jZkw3QXoyeTV5Y1Z3bGpIYjNzVDhxT3JtTlliY2hnU2R6TWdhLWFVVUM2Mms4VV9ZNXJ0eExGVVFZaEs4dm14OTIyRjdULUowc3VDZENsaVpJbVF5ZUlFbS1OdXNtWnBOampfYUVtLXRRN005ZU5jMGJjTl",
     "ne_iso_3166_2": "DE-BY",
     "ne_admin1_name": "Bayern",
     "sources": [
-      "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUG9UOTJUelFaU2lMeGU1OUVpdmVHM19iX2RjNDdXaFRZV2lPWE0yS3dpNkpfOXB5RHI1bHlNMER3ZFV1VzRQTWVPZnhyX21pZDFGY1pLczFodHltWDJ3cWxEdjBOZ3NiZ2lWMXl2MWtrRDNaTGZnb2sxVG0wUUo4WDZPNDN6TWotRUVsRjZtZkw4b0l5aF9Hb0MxYk9ORkRrVi1GanpBaWdybnNmX1E0dFZudU1iMjVtdzJWWlNvVm1hZnpVeWZTMWdDSVo4WkFPV294X1oxWDZicC1pTmNJNHJIOWU4WHFsSTZFNDYyb3lyWVJ2aE9taUpoXzM3UzVYZGRKUmpkallLVWVieUxnSw?oc=5",
-      "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcDRfZkVhNWRaRVZPR1pCZGZSUjRwZUpUbWRpOUdDUzdsTXdZVmlaSTZUREc2REZUMlQtc3ZIcDlFNFA1YXlMZExaS2plNE4xU0RadEx0Y3RkVUU2d2o4UkVMSXRqN3VTQTZldHFmOExlUFowREV2eHFieWptNS1KQnB3WUlzVUNJX09VemFtSHpsZWo4UjlRbDhlRjVaa3JDWkJuVXJoZTZGRUpydVYzMEVROVBfTnAtZzFzYkM4dm1kRm5kLTRReGV4Q3NZMHlYLUJleHpSYkMxWTVIdG9Bblh0ZFkzNjVfN2xsQjJMY3J5QU9pWVF3azR5XzBVUkdvVnlncHp0LWUtVjFsRk5DSw?oc=5",
-      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN09wT0JEU3JkWTB6b1U5cTg0S0VvTmxoUGsyU2F3dWRSRjFDMHljNHpUenhSS3FUOE12Q24yekU5bTNpVl9ENHBmYi1SUWxSQWFrUVNqcGp5WFVHY2pXWWFoTUxfbjRralhyYm1nQkxoYmVIRG5neEVmNFNfN0YwLWRMbXFvbnZQYjVHcGo4TXI5d1pQS2tUd3lBdWItbGtla3JmX2lqZWhVRFNNZUJKMDUzTjJURllNU0FlQ2QwZ3ZlbVk?oc=5",
-      "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQVA5cFBCb292TXYyUmVVOHhBSzJJcERVdXZvTnF1RlQzc25rNkVMY3JEZFJuNjEzYnZHeGdzUTZrQkxxYjF3ZGlvSERjcF91SVNhTkljLWYyS05TSk90RFJldGZZdWd0NzlKanVpSlE5UUJHY1RzMTFvTEZZdmtfSVlYdkItV0R5QVlySHdJV1M1RjlsczJLWUk5YzhSTG5WdGswLWZDZkM4dEFQR0cydEJkdzNQZHpFVzF1RnJ4bHVnZnlqUXlmRUlLTzQ4QU95Z0x5ZVJvT3VOcTN5OVE5dXJqcGlMNWdTdWFXajFpWHhNZHdrYWFtUVZHSWdVMF9sd1VLOXJSclRWNW5xdWFZTg?oc=5"
+      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONUJNemtoMVpBbWRBUXJYb3h4eVg5bWd3ZnpxVVpJN3FCcjJvSWJCbFZVS1U4S3dXZV9fZGxSeXBTdWlvam5jZkw3QXoyeTV5Y1Z3bGpIYjNzVDhxT3JtTlliY2hnU2R6TWdhLWFVVUM2Mms4VV9ZNXJ0eExGVVFZaEs4dm14OTIyRjdULUowc3VDZENsaVpJbVF5ZUlFbS1OdXNtWnBOampfYUVtLXRRN005ZU5jMGJjTl",
+      "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX1gyR202NjZjV2Y4UzE1c09WWjRGU1FXQ1c1aTlHQVg5YUlpVFYzOWxzb21rcjlOcklfRWJNaW4ya25HWGxIRDZJajBXZEtSZllBQV8yRy1rVVdtMm5veHczQmd4S2xFTXJ3cEFOSXBHSVlZd0hDTWlseVNvOF9Mb2xJSTgwQkJoS21uQURRU19CWnlLaFRudFFRQjVZWTdXYWhaRWhpWTZvbHpIRk9wLTlYa0hoR1oxRn"
     ]
   },
   {
-    "location": "Dresden, Saxony; Riesa, Saxony",
-    "adm1_code": "DEU-1601",
-    "country": "Germany",
-    "source_url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPdjhmdVZ0d1dIVFJWTlZWOUNidy0wbHNxMWFqT0UtcV90U09WN2Rsa0EzX3FBaGZnSDhfUzNXZlNtR2s2czRzdnM3S19UZmFISmpCOG9SUWRyQlhFWDlOY0pMb0ZOYi1xMHduVjdoQ3NqdWdQd2dqMDR0dFFmQ0F0RVF3UWEzYmFORHF5R0drOXpDcHdzeXpjb21mVUpvN01hRXNpTko4OUo3OFRaN0VCXzNLZjJrN09ybVJUU0tIX1NXM2ZHSmJRdXptYTAxemxMTzhYaDNfQk9yT3hESGcxdGFXZUl6SVZFUU5lNEh4MmliSFJIWlg0ZjJ1WmFRamlzaTdSUEtwWENndUFsSGNoLVoxekNkOXpqQzBaWGtiZnJvN3pnY2VXTTlMSE94XzdYUE9kN0JLNVZMeFBQanB1aDd2SEwtWjNQOExXSC1OOXZlcW1FYl9pRTRfT2k0anlDUG5xTnJFX0hENk1EM3NwSlFJamFZNGtoNHpR?oc=5",
-    "ne_iso_3166_2": "DE-SN",
-    "ne_admin1_name": "Sachsen",
-    "sources": [
-      "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPdjhmdVZ0d1dIVFJWTlZWOUNidy0wbHNxMWFqT0UtcV90U09WN2Rsa0EzX3FBaGZnSDhfUzNXZlNtR2s2czRzdnM3S19UZmFISmpCOG9SUWRyQlhFWDlOY0pMb0ZOYi1xMHduVjdoQ3NqdWdQd2dqMDR0dFFmQ0F0RVF3UWEzYmFORHF5R0drOXpDcHdzeXpjb21mVUpvN01hRXNpTko4OUo3OFRaN0VCXzNLZjJrN09ybVJUU0tIX1NXM2ZHSmJRdXptYTAxemxMTzhYaDNfQk9yT3hESGcxdGFXZUl6SVZFUU5lNEh4MmliSFJIWlg0ZjJ1WmFRamlzaTdSUEtwWENndUFsSGNoLVoxekNkOXpqQzBaWGtiZnJvN3pnY2VXTTlMSE94XzdYUE9kN0JLNVZMeFBQanB1aDd2SEwtWjNQOExXSC1OOXZlcW1FYl9pRTRfT2k0anlDUG5xTnJFX0hENk1EM3NwSlFJamFZNGtoNHpR?oc=5",
-      "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEowTi1wLTFSYlNMUTdWdm1WWk5BU2JvZWgzQzhwV0NOTWFsT2doajBRbW1scDZTLWtUZkRRWTF3UE51RzBCUExEQXpqWjUtb3BzMVA1M3pDM1I3RlVLSlBUMTBpVmdOODZaQ2FYX3JyMmFUdkw5aVg0QUpHX2ExMzVtR2V1MWR6YTlPRXhNM0JoNWRsMUl3aVFMc0NpU3hDcGMtaV85TWI1MWVkaS1EZ1VYeUxmdkwxSGlyTm9ncnAycHRrY0JCTzh4RQ?oc=5"
-    ]
-  },
-  {
-    "location": "Sawang",
-    "adm1_code": "IDN-1136",
+    "location": "Green flood alert in Indonesia; East Aceh, Aceh",
+    "adm1_code": "IDN-1185",
     "country": "Indonesia",
-    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbkFDNGsxQjZSWXpoTTVEWWMtdTBQUnctaFVqMk9DT1JIbWJZTjYyVUpfblVMdWU0cUxmUUJoOTBIMFlwRVJVOTl0Uld5SzZlNEd3YnFOVTBnUXlBX1BneE45YWdxdzlrR1R1Q09sTkJtZVNVYXA0VkhjZlVYVDNXdkw3UGF3dzR6QUdlcXlYeXJ0V3Z0TlNlTHRhUEl0VFF5ekwzeENicTVDdlROUDNsVUJfWVE?oc=5",
-    "ne_iso_3166_2": "ID-AC",
-    "ne_admin1_name": "Aceh",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
+    "ne_iso_3166_2": "ID-KI",
+    "ne_admin1_name": "Kalimantan Timur",
     "sources": [
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbkFDNGsxQjZSWXpoTTVEWWMtdTBQUnctaFVqMk9DT1JIbWJZTjYyVUpfblVMdWU0cUxmUUJoOTBIMFlwRVJVOTl0Uld5SzZlNEd3YnFOVTBnUXlBX1BneE45YWdxdzlrR1R1Q09sTkJtZVNVYXA0VkhjZlVYVDNXdkw3UGF3dzR6QUdlcXlYeXJ0V3Z0TlNlTHRhUEl0VFF5ekwzeENicTVDdlROUDNsVUJfWVE?oc=5"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2s0Y0hTdVVBbVB5Q2FESjJjMUhONlNwVFBVZ21NQzRjRnc1MzJKa1V0MDM4U0Y5UHE5NzZNakRHZ2pBTXhLZHNzR1QycHJHQy1yaHlRejZ4dk96Qlo3eUhRV3NLX2hOOE9ub21ReFVfYWJlZTZ3dkFTTFB0TjlDNkNsQkJSZklaWW51UlFfWERQTEpuMl9OY1hGUGg3Q0JBNnhhd2dXSi1fYk1aWi0yTjUydFF6dw?oc="
     ]
   },
   {
-    "location": "Pasteur, Bandung, West Java, Indonesia",
+    "location": "Bekasi, West Java; Pangenan, Cirebon; Cirebon, West Java",
     "adm1_code": "IDN-1223",
     "country": "Indonesia",
-    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlZzcXlkSEl1OTNjZWxIbVVJQ2gzdWJFUEh5Q1M0MXJvYVM3eGhDTGZxTnNVSGJNMzlMZGlvSWQ0TFBLc2FfMVoxTzF6d0FaeEJUN1FQeFBOWkIzbXFsaEc5bTBDU0ZBMGs0d210a2JlcVZfeTNGR2pDYXZlb3pNV0Z6US12M2gyOFRsZndrTlJURTRLSlZJa05vVldhNUZQbnBB0gGoAUFVX3lxTFA2MzAyRmdjVTViTHlDR2JjUjZ4dXVQRUhFZlFnMFd6aXNBOEkyQkJuMmZXRjVXYUNFbGJoYXpiR3hRWFJsZ3JhWG5wR19NeXF0SnBseUYwQ3A1dUJRbWdsd3VTQUVkMjhWdjBXa1NMdkZUTkt0UWg4M242M2JBenZPS2ZOaEpreUFqZWFxMnJGbTNaLVdpcl8xZkVldVBJYnExUENCWUpLaw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGhQREF6c1N3c1VObHg3ckw3Q1lPcXhDZk80aWdkVjlUaGlUdUpLeUZGR3hIMGU0V1RrMFZ6dkh6X2JNSGhMblNnNlctZWlfZXlwZGZ0UGpfaTBEWnJqQm1ybTUya0c4VmJ5NUc5M2YyOWhoU0M2X3RlWVJYSnhuUHBCSEZaRUdSX3ptSnRlSnpCXzZRUGk1R0FnYmZYQ3JMSlBoMzA5bDNGRi1lMUg5Mk1ROGJFYnJycUlkUEpfRnJMYg?oc=5",
     "ne_iso_3166_2": "ID-JB",
     "ne_admin1_name": "Jawa Barat",
     "sources": [
-      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlZzcXlkSEl1OTNjZWxIbVVJQ2gzdWJFUEh5Q1M0MXJvYVM3eGhDTGZxTnNVSGJNMzlMZGlvSWQ0TFBLc2FfMVoxTzF6d0FaeEJUN1FQeFBOWkIzbXFsaEc5bTBDU0ZBMGs0d210a2JlcVZfeTNGR2pDYXZlb3pNV0Z6US12M2gyOFRsZndrTlJURTRLSlZJa05vVldhNUZQbnBB0gGoAUFVX3lxTFA2MzAyRmdjVTViTHlDR2JjUjZ4dXVQRUhFZlFnMFd6aXNBOEkyQkJuMmZXRjVXYUNFbGJoYXpiR3hRWFJsZ3JhWG5wR19NeXF0SnBseUYwQ3A1dUJRbWdsd3VTQUVkMjhWdjBXa1NMdkZUTkt0UWg4M242M2JBenZPS2ZOaEpreUFqZWFxMnJGbTNaLVdpcl8xZkVldVBJYnExUENCWUpLaw?oc=5"
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGhQREF6c1N3c1VObHg3ckw3Q1lPcXhDZk80aWdkVjlUaGlUdUpLeUZGR3hIMGU0V1RrMFZ6dkh6X2JNSGhMblNnNlctZWlfZXlwZGZ0UGpfaTBEWnJqQm1ybTUya0c4VmJ5NUc5M2YyOWhoU0M2X3RlWVJYSnhuUHBCSEZaRUdSX3ptSnRlSnpCXzZRUGk1R0FnYmZYQ3JMSlBoMzA5bDNGRi1lMUg5Mk1ROGJFYnJycUlkUEpfRnJMYg?oc=5",
+      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQXpnSW1hQ0F0cldzV1R2dkNweVJxWXVpaEU1YTBCcnE0WGFSSXpSN1N4T2ZIZm9fQjhPVkZsUmFDMThIZzFfMHp3MWNJYlg2b2tITjVMaHNBVXA0eVh1NXg3ZXJMaWNlN1M0T2xKQzlxc2JWbkhqSDRuY0ZUUWdoR0tra2pSbHZDVU1WX3RJNXcwVV9INTFISHFXVUdFUy1Od2dERW1YYnd0czAwLTBhRS1qUGtUMHpGNmlBOGFBVWdMRXBiVFFDaVhNWmc4THdMOVpYZHVhZkhLc28?oc=5",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjI4R0gtdU1lSVo0bm1SOW9sVTFsV3ZWREpwWnBIWFBDbXEzMThsQXVKVVpGVlFjSzE3V2I1aXNIYWFoWV9xc3NaRlEzSDVxdmt4ZmM0bWxyTmZDNEtrenlKUW9XNTBCRTZLM2U2akNhSVV1MXh2M3hSUWFlemR0enlSeUdGRDlwZ2VOeHBneGhPeC03Zk5HTHpyWEd5X2dnMEHSAaIBQVVfeXFMT04yOEdILXVNZUlaNG5tUjlvbFUxbFd2VkRKcFpwSFhQQ21xMzE4bEF1SlVaRlZRY0sxN1diNWlzSGFhaFlfcXNzWkZRM0g1cXZreGZjNG1sck5mQzRLa3p5SlFvVzUwQkU2SzNlNmpDYUlVdTF4djN4UlFhZXpkdHp5UnlHRkQ5cGdlTnhwZ3hoT3gtN2ZOR0x6clhHeV9nZzBB?oc=5",
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUWhVay1KbkRvSGFrdnBPUDFCNExPazFFcEFXU1N3OThUdjRqZmpBdnpCckwxMDhxSW9iTm9tY3VfSU5jSzZmcHhwd0k0WTV1MmZYYV9EdEdVeW9ORkp0TVc4TU04bUFCOEFYTG5TeWsxMmdBWVlDYWJyT1pMRHc0c0JrVmN1YmRlb0dXNVJhUmdhNDhyX2xsbkFCdnFoRlhZYlliMXVMUXJsdVZtTDlnd3JCcmhOdmFEdVllWV82RGJ3LTQwTFNqM0M2ZFFyUUZlZGJmbQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWEZ3QXBfelhsTGduYWZqYmVrTXpoN1VSb2J5VDREWGNwOG9yVnVnNDFtOGVYbzdzOFdodXkweDhxMXV1ZUo5alFqT185UTQzOG5PZmFrZS1VdUNwYUZyWFozdkFmVjRGaU9FVUhia2hjZDE0bnhJenZqelNFYnM3MFdmN3Y1bVhHZ1htWXhtNGpucWY4ZWhqbXp1eEpnNzF3RjhtN1M1WU7SAa4BQVVfeXFMTU0zQXR4RzVaTk5JVUozMkNVdDNSVUpzd1NfSldteVNHMVl4ZzNBc2NCeWR0b05iMHJaTVVKSDhlSnNVLVdETDBfVF93RWw1MmtwRV9pZ3poVTdXY2NpRFVlZGlHWlRmeXNTN09heGI2eXdDcXJ2T0p6QlNDSTFTeHFvbEI3ZTFVYjFQWnQ1Vm5zT3YxVWpZTUdKbHdvZElNcWk1OWd5SF80c2JyTTFR?oc=5"
     ]
   },
   {
-    "location": "Pekalongan, Central Java, Indonesia",
-    "adm1_code": "IDN-1224",
-    "country": "Indonesia",
-    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeXNGZlNKdHNSYTl5ZkpmS3BpQ1NiMFVaLTNhZXA2RjlDTzRoWjVQUjdWUWpiZGZTMm1MNS1CZFZkVE9hVTJHN2hmVGhtVzlwU0E0andseS02THNYam56RnJnVG5WVldJUGpELTU0WGo1SzZ6eFdjYzN1RTVNWHZpYXJUX0xKOTdKQkkySHZvZi1fYjFaNWk3ekxpNzNYRWpkdjh1X3hVQUt2UE1UVmQ4ZjMyQzloWVdLMG5pcGxxYUpiQjN3aXgwYUJSQmtCQS1EMF9n?oc=5",
-    "ne_iso_3166_2": "ID-JT",
-    "ne_admin1_name": "Jawa Tengah",
-    "sources": [
-      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeXNGZlNKdHNSYTl5ZkpmS3BpQ1NiMFVaLTNhZXA2RjlDTzRoWjVQUjdWUWpiZGZTMm1MNS1CZFZkVE9hVTJHN2hmVGhtVzlwU0E0andseS02THNYam56RnJnVG5WVldJUGpELTU0WGo1SzZ6eFdjYzN1RTVNWHZpYXJUX0xKOTdKQkkySHZvZi1fYjFaNWk3ekxpNzNYRWpkdjh1X3hVQUt2UE1UVmQ4ZjMyQzloWVdLMG5pcGxxYUpiQjN3aXgwYUJSQmtCQS1EMF9n?oc=5"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "IDN-1225",
-    "country": "Indonesia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "ID-BE",
-    "ne_admin1_name": "Bengkulu",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Ciwandan, Cilegon",
+    "location": "Cilegon",
     "adm1_code": "IDN-1226",
     "country": "Indonesia",
-    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWmI1RWViYVk3MFN6cXlDVm56RFl2NUJnSC1PME1WVTBDVFdLMXFkRGlubW1lMUhSTVJ6a0VHRmRpWlNzRkxwYUFUdHQtaUZ3ZDN1T19iZDVubG9lZUhqb0hGQ2pxUFhBbm80R2VKcG8wMTVIYXdNMHZoODZIMDlqM0Q4SUxiVG45WXVyWDdXWE1FRnBwNVQtcFdYNi1qeW02Mlc4aDlEMTlSWjkwUXA0M0o1MEdiTWwtVUFZM19GWVgxZEdkS24wOVpB?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeUNxSDZrM3VVZWZnZlJlWkVadmF0OGlqUjRkaXJsQUdQd2w0blUxaXR6UTVSNFhLbVdrT0VySjRoN3czRVBGUkFEbmxVR09mU0x3ekpJaEo4UF9zQ3FoWkRza0ZVSzVBQUt2N3l5VVVpNmJJNkpUS0lOcS1qVy1McFltUERiOVltUHhmUzBBNUIwQ0lGV0VqWU9UYzd5aEQ1Tzc1X09EMEp2T3hvSEkwX0hXRUs0U1Z6VVVCN0JDS19MVTBFXzdoWG1B?oc=5",
     "ne_iso_3166_2": "ID-BT",
     "ne_admin1_name": "Banten",
     "sources": [
-      "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWmI1RWViYVk3MFN6cXlDVm56RFl2NUJnSC1PME1WVTBDVFdLMXFkRGlubW1lMUhSTVJ6a0VHRmRpWlNzRkxwYUFUdHQtaUZ3ZDN1T19iZDVubG9lZUhqb0hGQ2pxUFhBbm80R2VKcG8wMTVIYXdNMHZoODZIMDlqM0Q4SUxiVG45WXVyWDdXWE1FRnBwNVQtcFdYNi1qeW02Mlc4aDlEMTlSWjkwUXA0M0o1MEdiTWwtVUFZM19GWVgxZEdkS24wOVpB?oc=5"
+      "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeUNxSDZrM3VVZWZnZlJlWkVadmF0OGlqUjRkaXJsQUdQd2w0blUxaXR6UTVSNFhLbVdrT0VySjRoN3czRVBGUkFEbmxVR09mU0x3ekpJaEo4UF9zQ3FoWkRza0ZVSzVBQUt2N3l5VVVpNmJJNkpUS0lOcS1qVy1McFltUERiOVltUHhmUzBBNUIwQ0lGV0VqWU9UYzd5aEQ1Tzc1X09EMEp2T3hvSEkwX0hXRUs0U1Z6VVVCN0JDS19MVTBFXzdoWG1B?oc=5"
     ]
   },
   {
-    "location": "Mengkiang, Sanggau, West Kalimantan, Indonesia",
+    "location": "Green flood alert in Indonesia; Singkawang",
     "adm1_code": "IDN-1228",
     "country": "Indonesia",
-    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDVGakdoSkM1RGlmSUZMOFBXd1JSaUhULXduaU5Oc1hiZUZ0cDFOUm8yQWtMQVB5NElWTHd5SUFBTHNGZDVmSWJZM21MQ0F1M0puS0V2SlNzT0RCOUpRV19ZMGhnZUVTUVRJbTlnNGR2eThqa196dXMxcWY5TVB0bHdERmRobm5weHROblNlMl9RNFE3RU4wY1Z6MUV5dDg?oc=5",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
     "ne_iso_3166_2": "ID-KB",
     "ne_admin1_name": "Kalimantan Barat",
     "sources": [
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDVGakdoSkM1RGlmSUZMOFBXd1JSaUhULXduaU5Oc1hiZUZ0cDFOUm8yQWtMQVB5NElWTHd5SUFBTHNGZDVmSWJZM21MQ0F1M0puS0V2SlNzT0RCOUpRV19ZMGhnZUVTUVRJbTlnNGR2eThqa196dXMxcWY5TVB0bHdERmRobm5weHROblNlMl9RNFE3RU4wY1Z6MUV5dDg?oc=5"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "IDN-1229",
-    "country": "Indonesia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "ID-LA",
-    "ne_admin1_name": "Lampung",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "IDN-1230",
-    "country": "Indonesia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "ID-SS",
-    "ne_admin1_name": "Sumatera Selatan",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZk16Sk1WWngwQ3h2OWVPaEhKNDJ4WVJ3RlRuOXVrMXNBQlRQcXVxaktUSEtBOVpqbVdMRnVhdnhVSjBqNnNwRXZQdVNVUFpzUVlkWnZQYk1ndmJKNHFtcEVkMWJ2SzhvYkZ4d3ZSUGxHSGUwX1pITVJpaUpieHBPNW4xWi1FZUlIajh2NE1Ha01CRGpISVcwSDVaaWl0cXhueFIw0gGoAUFVX3lxTFB3WXd6VUU5ekxhM3JmZ1YxZkRubHlTOGxXbGY3dXRsWmM0LWYxakVaazJGZWJsdVNZdmdScUtxbVpIdnBjZ3VkQ045VWlFQ1g2WTVfZF91T1dNeW5idWV4QS1ZcHRITUI2RGRLeFZqZU16OEpTaEFsZ3ZpZkw2Q3NfMW9DTlEzX3lDNzBEQ2tUYUlDcHRjQ3VGQmxxd0xGaFhxdWRIQ1BCUQ?oc=5"
     ]
   },
   {
@@ -429,520 +258,409 @@
     ]
   },
   {
-    "location": "Banjar Regency",
-    "adm1_code": "IDN-1234",
+    "location": "Batu, East Java; Sidoarjo, East Java",
+    "adm1_code": "IDN-1233",
     "country": "Indonesia",
-    "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVV6ZGxVOUNBeldJMWN5NFpLazY3T2NXY1E3bmdtUmNuN09nWU9rT3l6MFYyMzNqYXEtZkxmVjRhUnQzZEdzLUVJNnFfYU9BM2luT05uUVJPRDZyLWpQeF9NUUM0YmUyR0xyZFp5V3BqWGhzVFRXMXlmdXlncGxTUkczR0FMUkE0TWRsTFFDNXhseXU2dTjjZ1BJU2J6MlAwa2RmQnJTWXluc1VmS0Njbnp3?oc=5",
-    "ne_iso_3166_2": "ID-KS",
-    "ne_admin1_name": "Kalimantan Selatan",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1Iycmt6MnZrYUVCbDJQMEdtaHJkYTNIRnVPV293X29Rc3ViVlJWUEdWQWJDVHBnTjhOblNMX2k5SEVmdXUwMllHVC1CLVRQOVBZN091TDRINndCVkFhMklxeUMyd2tmR3RRcTYyRHBaSlFVUlNScEJPT3A1cUItay16LU92QWRMWnpXRy1UWGxvd3ZzdDJZNEt0NWdPQ1c1MFA4ZXBOSFltZ1o2TE1GTHZBZ2djOVpLaERBTERraXlHX19kZHJF?oc=5",
+    "ne_iso_3166_2": "ID-JI",
+    "ne_admin1_name": "Jawa Timur",
     "sources": [
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVV6ZGxVOUNBeldJMWN5NFpLazY3T2NXY1E3bmdtUmNuN09nWU9rT3l6MFYyMzNqYXEtZkxmVjRhUnQzZEdzLUVJNnFfYU9BM2luT05uUVJPRDZyLWpQeF9NUUM0YmUyR0xyZFp5V3BqWGhzVFRXMXlmdXlncGxTUkczR0FMUkE0TWRsTFFDNXhseXU2dTjjZ1BJU2J6MlAwa2RmQnJTWXluc1VmS0Njbnp3?oc=5"
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1Iycmt6MnZrYUVCbDJQMEdtaHJkYTNIRnVPV293X29Rc3ViVlJWUEdWQWJDVHBnTjhOblNMX2k5SEVmdXUwMllHVC1CLVRQOVBZN091TDRINndCVkFhMklxeUMyd2tmR3RRcTYyRHBaSlFVUlNScEJPT3A1cUItay16LU92QWRMWnpXRy1UWGxvd3ZzdDJZNEt0NWdPQ1c1MFA4ZXBOSFltZ1o2TE1GTHZBZ2djOVpLaERBTERraXlHX19kZHJF?oc=5",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamVjQWYtNUx3VE1DcWk3aXBtTHViV1VHZzhQZmRwdmtYSTN6S0RmQklVc0pKMlVhVDQzRTJkOTFlbTNxQjlEQWk5Yk1uUDB0Q3E0ajltSE1hSE5IYjhCWFBjeGM2bGVKRHdDcG9hMmVhSVg5UkFXZjQzeW9vOEhXZTZfc2VIc0huQlBlNlI1ZElKZ1k?oc=5"
     ]
   },
   {
-    "location": "Green flood alert in Indonesia; Tanjunguban Selatan, Bintan, Riau Islands, Indonesia",
+    "location": "Green flood alert in Indonesia",
+    "adm1_code": "IDN-1234",
+    "country": "Indonesia",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
+    "ne_iso_3166_2": "ID-KS",
+    "ne_admin1_name": "Kalimantan Selatan",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
+    ]
+  },
+  {
+    "location": "Green flood alert in Indonesia",
     "adm1_code": "IDN-1796",
     "country": "Indonesia",
     "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
     "ne_iso_3166_2": "ID-KR",
     "ne_admin1_name": "Kepulauan Riau",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd01FMW9oaDBBSDU0OXk3eEpkWEJyQkJCTzFod2xKa1o5bHBlUkM5RWdyNUtsTGVxN1pWTVVCcnphbTV0aS13c0lpNk9yTEFPcUZoSlFGcVNkanlsWDdDTFJHLUFUZEY5TUZCbWdRNFE3THhqb0w4SzFXT2RDem00VG1ySVVURVdobDVwbzhPVURHcDk1Y1ZlM3VNNnpKV2hob05lQjc1Y2FTWWVmelRPd3RrQ09OakN6ZmJTa05lSHM0Zw?oc=5"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "IDN-1930",
-    "country": "Indonesia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "ID-JA",
-    "ne_admin1_name": "Jambi",
-    "sources": [
       "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
     ]
   },
   {
     "location": "Green flood alert in Indonesia",
-    "adm1_code": "IDN-492",
+    "adm1_code": "IDN-1931",
     "country": "Indonesia",
     "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "ID-RI",
-    "ne_admin1_name": "Riau",
+    "ne_iso_3166_2": "ID-KT",
+    "ne_admin1_name": "Kalimantan Tengah",
     "sources": [
       "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
     ]
   },
   {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "IDN-539",
-    "country": "Indonesia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "ID-SB",
-    "ne_admin1_name": "Sumatera Barat",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Bima; Sape, Bima, West Nusa Tenggara, Indonesia; Dompu, West Nusa Tenggara, Indonesia",
+    "location": "Bima, West Nusa Tenggara",
     "adm1_code": "IDN-555",
     "country": "Indonesia",
-    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1VCaVNUUEQ0WjRwSWhLV241c2NlR2dGUU9Kbl83RW81dENJT1FXcU9fU1cxaXJqdjc5T1BwMVo1bkVDMjhfc0xXTmlpRTVTcm1weUFfUEh4cW9JdF9IX0tLS0ViVlFQZW9NR0ZQZTQ1TWU4dFAwd09DUmU1b0c5YnB5VTRESVU4Y0hhM2I0RQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM0JqOVpoZU9vcm1qdjZ0RFo4ZU1GdGQ5UlRRSDJqS0VxMnJVN3VsWnFDUlhmT0JQb0VtemhqTkUxaGYwaFM5aWJyMHdCU2hjQVFLLVE4RTlWLTFOaTF4OU1qVmlmNGV3UzBzdGtid0hVSkxFNFZrUmU3blhhc0FucU9vaUx0SEJtbUk2RVVweU9xZm82aDF6LVNjSjczeE4xbThTYWFKVHk1a2ZuRUFEWXpzNGNBUzNtM2d4QWwyZGVuaXhWQVBR0gHMAUFVX3lxTE4waXVoS3FmSjlCaGF2SjZZUEF0RjFNY0R6czluY01kWDFuR2Q0dHhvSzlXOFc0UG9nRkxycWRkb2xiSU51Y1ZfVkNqWmUyWlpCSi1Dd0w4Z3Z5cHlVaXpWeW9xUDcweXg5R3h1RjF1NWNvWHpkUl9jbjhzZlNpdjdzUDhhTmF1Ul9DekIyZnkxazlQQ2I2LVZ2TFEyWV95TjJWTG5Yc1NSdmc5VVg4dW1HdmhkM2F4OFdzczdRNXFuSjlqVXJjMFExTngtcg?oc=5",
     "ne_iso_3166_2": "ID-NB",
     "ne_admin1_name": "Nusa Tenggara Barat",
     "sources": [
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1VCaVNUUEQ0WjRwSWhLV241c2NlR2dGUU9Kbl83RW81dENJT1FXcU9fU1cxaXJqdjc5T1BwMVo1bkVDMjhfc0xXTmlpRTVTcm1weUFfUEh4cW9JdF9IX0tLS0ViVlFQZW9NR0ZQZTQ1TWU4dFAwd09DUmU1b0c5YnB5VTRESVU4Y0hhM2I0RQ?oc=5",
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oQTdJRHd3bnBKWldPbEtsbFpSeUItNUZqRDN1R2RTNjRRTTdGN2VBc01nc1pzWHR5ZjJWY3M0bHhZQ0t5UjE5eHFXMEFmT2JDaEtoN29BcGtYUG1QUFpCcGl0UjBSUGF6dGc2bVcyelUzRDBqZC05a19BYw?oc=5",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0dvYWw3dmdVbDRNX3JxQkRtZmNVNWtGRnJabkV2VEhnbUM4MThuSjBSalUxczRlbWJWMDZVLW9DQVNFY1dGVnhyOW4yNXJtQ1FIcGNFcVVGTXhSZFdjV2RzTVBhRG9KM0lzZVVyRnNxeE9tZlAwQ2N6bnBXemVTbkUyWU5fY1RZVUVubTNHM1dBNDVKU2Z2SDRpRGktQ3RrRmZ5SWNB?oc=5"
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM0JqOVpoZU9vcm1qdjZ0RFo4ZU1GdGQ5UlRRSDJqS0VxMnJVN3VsWnFDUlhmT0JQb0VtemhqTkUxaGYwaFM5aWJyMHdCU2hjQVFLLVE4RTlWLTFOaTF4OU1qVmlmNGV3UzBzdGtid0hVSkxFNFZrUmU3blhhc0FucU9vaUx0SEJtbUk2RVVweU9xZm82aDF6LVNjSjczeE4xbThTYWFKVHk1a2ZuRUFEWXpzNGNBUzNtM2d4QWwyZGVuaXhWQVBR0gHMAUFVX3lxTE4waXVoS3FmSjlCaGF2SjZZUEF0RjFNY0R6czluY01kWDFuR2Q0dHhvSzlXOFc0UG9nRkxycWRkb2xiSU51Y1ZfVkNqWmUyWlpCSi1Dd0w4Z3Z5cHlVaXpWeW9xUDcweXg5R3h1RjF1NWNvWHpkUl9jbjhzZlNpdjdzUDhhTmF1Ul9DekIyZnkxazlQQ2I2LVZ2TFEyWV95TjJWTG5Yc1NSdmc5VVg4dW1HdmhkM2F4OFdzczdRNXFuSjlqVXJjMFExTngtcg?oc=5"
     ]
   },
   {
-    "location": "Livorno, Tuscany, Italy",
-    "adm1_code": "ITA-5380",
-    "country": "Italy",
-    "source_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOaEs3REJqNDZsRHM0UEhIWFZFLUN5Ujk1SHN2WE00ZV9lUVVrSXZRdjZsLUdIRk0yLVFaWFRGSEw0UGs1SkE5RTdESUtOQV90UHpkX1VqOFdDamJhbWFSeGk1VElfRmFGWUdyNEw1VWZ3d0d2ZXVITXJzZDNlUWRONUpVUlM3MlU2UXludUpId1lHd2NiclE5ZzRMVlBIUjFNWm1mcExmUGstT1NFWlM0S1d0ZE5HYWZRSGozRzdlRUhiYk5iOWVkVE9nRGdnVmRYa05lakp3TEprM3BnR1NaTTlkYy02WTVxZ0pLcmJHMW1KMnVJS0NBcHN0ZDBTZkxNQ2Z4QXdDVnNKTkJhZXItY2pR?oc=5",
-    "ne_iso_3166_2": "IT-LI",
-    "ne_admin1_name": "Livorno",
+    "location": "Parimo, Central Sulawesi; Parigi Moutong, Central Sulawesi",
+    "adm1_code": "IDN-557",
+    "country": "Indonesia",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkR3SWZuU0dMYXdybG8xMlNPQnJlRUVURk1pVGJ2Y2NydWF1LThILU1pU0VQQk9SVFpFV3E2NUJBcmUtaXVwSG0zaU5UR1AySVRrYlBrQkljU1BDdnJ1R0d1NjB0VTdual85Q09EMGxjRGIxdlFZVndpclpiUXpsc3g0c0hvbnp5a3lmM1VtYnotYktpcl9mUWp0WEs1V0psQmduQmtnZ25QRklPN0h1X3lNMjZfNUk4d3h5cUt5STc?oc=5",
+    "ne_iso_3166_2": "ID-ST",
+    "ne_admin1_name": "Sulawesi Tengah",
     "sources": [
-      "https://news.google.com/rss/articles/CBMikgJBVV95cUxOaEs3REJqNDZsRHM0UEhIWFZFLUN5Ujk1SHN2WE00ZV9lUVVrSXZRdjZsLUdIRk0yLVFaWFRGSEw0UGs1SkE5RTdESUtOQV90UHpkX1VqOFdDamJhbWFSeGk1VElfRmFGWUdyNEw1VWZ3d0d2ZXVITXJzZDNlUWRONUpVUlM3MlU2UXludUpId1lHd2NiclE5ZzRMVlBIUjFNWm1mcExmUGstT1NFWlM0S1d0ZE5HYWZRSGozRzdlRUhiYk5iOWVkVE9nRGdnVmRYa05lakp3TEprM3BnR1NaTTlkYy02WTVxZ0pLcmJHMW1KMnVJS0NBcHN0ZDBTZkxNQ2Z4QXdDVnNKTkJhZXItY2pR?oc=5"
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUkR3SWZuU0dMYXdybG8xMlNPQnJlRUVURk1pVGJ2Y2NydWF1LThILU1pU0VQQk9SVFpFV3E2NUJBcmUtaXVwSG0zaU5UR1AySVRrYlBrQkljU1BDdnJ1R0d1NjB0VTdual85Q09EMGxjRGIxdlFZVndpclpiUXpsc3g0c0hvbnp5a3lmM1VtYnotYktpcl9mUWp0WEs1V0psQmduQmtnZ25QRklPN0h1X3lNMjZfNUk4d3h5cUt5STc?oc=5",
+      "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV2RiVWhRQ1hjWUZVSHBQM1hTNmtPTENGaUJ1Zmw3aWlDSkk3LUstQXk2OHlYMGc2bDFUQVg0TnlzbTl0am5EckFDWVpNc29uVFNzdjlUMU9tRkw2RjlodGxyVXFSUGVFWWxxa01ZYV9POTdvck5qZHhsZmp2dFRYVTR3eTdSNTQ4Rm94ZEc5Zmlucllwc0lVakVIRUgteEZNU3diWm5ScmxDdFU4elk0TA?oc=5"
+    ]
+  },
+  {
+    "location": "Chiba Prefecture",
+    "adm1_code": "JPN-1855",
+    "country": "Japan",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmZXNWRHVndtX0dZblkyNEZlQ09oYTlMcnV4MjFyYXVCZTdQYkNJOFRrNXlZaEdxMDMzT3N5U2k1Z0RZZ2dmSGF3T2RoX2FoS0dLT0I5VGIzb1pNYmE3LUI0dXIybGVkSFJLRXpMRHAyVnV5V0RTcXk5aXRXRVI2azVabG1nUElB?oc=5",
+    "ne_iso_3166_2": "JP-12",
+    "ne_admin1_name": "Chiba",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmZXNWRHVndtX0dZblkyNEZlQ09oYTlMcnV4MjFyYXVCZTdQYkNJOFRrNXlZaEdxMDMzT3N5U2k1Z0RZZ2dmSGF3T2RoX2FoS0dLT0I5VGIzb1pNYmE3LUI0dXIybGVkSFJLRXpMRHAyVnV5V0RTcXk5aXRXRVI2azVabG1nUElB?oc=5"
     ]
   },
   {
     "location": "Green flood alert in Indonesia",
-    "adm1_code": "MYS-1137",
+    "adm1_code": "MYS-1187",
     "country": "Malaysia",
     "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "MY-08",
-    "ne_admin1_name": "Perak",
+    "ne_iso_3166_2": "MY-13",
+    "ne_admin1_name": "Sarawak",
     "sources": [
       "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
     ]
   },
   {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "MYS-1143",
-    "country": "Malaysia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "MY-01",
-    "ne_admin1_name": "Johor",
+    "location": "Bhotekoshi",
+    "adm1_code": "NPL-1130",
+    "country": "Nepal",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1hDWWlqOFM5VkFIQXYyaUFhcFVjcDBZeUk0bGN0elhWUEtBdVNHaWJZdlhORnNWcG1MckVBenBxUzctMDN1eEMzdThabWc0b3pqb2lCbmg2azUxSjQ3Z3p5bm1oQzZ4d1ljUi0wVzdtYzhWOEhEU0ppb0Y2ZFhmLXNxT3dYcmw2TXNWNlB4bkxvSE9Fb3dGcENGdDhpQUFjQlHSAaYBQVVfeXFMT2RQRjVNUDdVZXUzSXo5M09neWRBUFhpVFdoQWM4QXlpc1Z1SmVVNEtFY19iaG55ZnZSalRydkU2TS0zNThsc2QwN29xb1lWbUM4ODhtWHJOYzhJcE8yNXJCZHRKUGRqYThjRng2SVJiUlAxcTVSRjNPamVjM3JuR3d3UU9XUEtjRVNQdnlLdUdwMFk1T002ZjFkc0F0NFFZVVF4eEROQQ?oc=5",
+    "ne_iso_3166_2": "NP-BA",
+    "ne_admin1_name": "Bagmati",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1hDWWlqOFM5VkFIQXYyaUFhcFVjcDBZeUk0bGN0elhWUEtBdVNHaWJZdlhORnNWcG1MckVBenBxUzctMDN1eEMzdThabWc0b3pqb2lCbmg2azUxSjQ3Z3p5bm1oQzZ4d1ljUi0wVzdtYzhWOEhEU0ppb0Y2ZFhmLXNxT3dYcmw2TXNWNlB4bkxvSE9Fb3dGcENGdDhpQUFjQlHSAaYBQVVfeXFMT2RQRjVNUDdVZXUzSXo5M09neWRBUFhpVFdoQWM4QXlpc1Z1SmVVNEtFY19iaG55ZnZSalRydkU2TS0zNThsc2QwN29xb1lWbUM4ODhtWHJOYzhJcE8yNXJCZHRKUGRqYThjRng2SVJiUlAxcTVSRjNPamVjM3JuR3d3UU9XUEtjRVNQdnlLdUdwMFk1T002ZjFkc0F0NFFZVVF4eEROQQ?oc=5"
     ]
   },
   {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "MYS-1145",
-    "country": "Malaysia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "MY-04",
-    "ne_admin1_name": "Melaka",
+    "location": "Kapiti",
+    "adm1_code": "NZL-3407",
+    "country": "New Zealand",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZFdwUHdYc0JKcUd1dlhvb2VCSnVKOFNNeUtMeWtHMEM0MmpLV1J6cVB3OFQtZW9IU1RtelFwWW9wVGR2TzIxQVpNdFFBODJZTzZNOVhtUW96TW1UR2JpcDhEUWNGMkRXVWRCTnpNdGx6N1BmMFBmSzBreHJHNkJkbjlvSjdJNU9UTlZEU08tQThfMnpRWm83bzZMQmNybkJXTUwzRzBiRGI2TktVZFV6X0VrQ0dUbDBkcXhBc29PUDkwaTBwRnc5Z0dUVGJESG16aGprXw?oc=5",
+    "ne_iso_3166_2": "NZ-OTA",
+    "ne_admin1_name": "Otago",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZFdwUHdYc0JKcUd1dlhvb2VCSnVKOFNNeUtMeWtHMEM0MmpLV1J6cVB3OFQtZW9IU1RtelFwWW9wVGR2TzIxQVpNdFFBODJZTzZNOVhtUW96TW1UR2JpcDhEUWNGMkRXVWRCTnpNdGx6N1BmMFBmSzBreHJHNkJkbjlvSjdJNU9UTlZEU08tQThfMnpRWm83bzZMQmNybkJXTUwzRzBiRGI2TktVZFV6X0VrQ0dUbDBkcXhBc29PUDkwaTBwRnc5Z0dUVGJESG16aGprXw?oc=5"
     ]
   },
   {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "MYS-1146",
-    "country": "Malaysia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "MY-05",
-    "ne_admin1_name": "Negeri Sembilan",
+    "location": "Wellington; Porirua",
+    "adm1_code": "NZL-5469",
+    "country": "New Zealand",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZFdwUHdYc0JKcUd1dlhvb2VCSnVKOFNNeUtMeWtHMEM0MmpLV1J6cVB3OFQtZW9IU1RtelFwWW9wVGR2TzIxQVpNdFFBODJZTzZNOVhtUW96TW1UR2JpcDhEUWNGMkRXVWRCTnpNdGx6N1BmMFBmSzBreHJHNkJkbjlvSjdJNU9UTlZEU08tQThfMnpRWm83bzZMQmNybkJXTUwzRzBiRGI2TktVZFV6X0VrQ0dUbDBkcXhBc29PUDkwaTBwRnc5Z0dUVGJESG16aGprXw?oc=5",
+    "ne_iso_3166_2": "NZ-WGN",
+    "ne_admin1_name": "Wellington",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
+      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZFdwUHdYc0JKcUd1dlhvb2VCSnVKOFNNeUtMeWtHMEM0MmpLV1J6cVB3OFQtZW9IU1RtelFwWW9wVGR2TzIxQVpNdFFBODJZTzZNOVhtUW96TW1UR2JpcDhEUWNGMkRXVWRCTnpNdGx6N1BmMFBmSzBreHJHNkJkbjlvSjdJNU9UTlZEU08tQThfMnpRWm83bzZMQmNybkJXTUwzRzBiRGI2TktVZFV6X0VrQ0dUbDBkcXhBc29PUDkwaTBwRnc5Z0dUVGJESG16aGprXw?oc=5"
     ]
   },
   {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "MYS-1147",
-    "country": "Malaysia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "MY-06",
-    "ne_admin1_name": "Pahang",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "MYS-1148",
-    "country": "Malaysia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "MY-10",
-    "ne_admin1_name": "Selangor",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "MYS-4831",
-    "country": "Malaysia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "MY-14",
-    "ne_admin1_name": "Kuala Lumpur",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "MYS-4832",
-    "country": "Malaysia",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "MY-16",
-    "ne_admin1_name": "Putrajaya",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Cimbebasia, Windhoek",
-    "adm1_code": "NAM-3340",
-    "country": "Namibia",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SNlFWUFJpbVJsellFS2lmS0JhdGpiemtFRzZBU0VINEZDbVlENUVxTDBTNmo0TXJvN0JnUFk3QVdXbFdmSklIRm1CeXF6MEdPcXJ3dlFn?oc=5",
-    "ne_iso_3166_2": "NA-KH",
-    "ne_admin1_name": "Khomas",
-    "sources": [
-      "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SNlFWUFJpbVJsellFS2lmS0JhdGpiemtFRzZBU0VINEZDbVlENUVxTDBTNmo0TXJvN0JnUFk3QVdXbFdmSklIRm1CeXF6MEdPcXJ3dlFn?oc=5"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "PRY-597",
-    "country": "Paraguay",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "PY-16",
-    "ne_admin1_name": "Alto Paraguay",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "PRY-598",
-    "country": "Paraguay",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "PY-19",
-    "ne_admin1_name": "Boquerón",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Green flood alert in Bolivia",
-    "adm1_code": "PRY-605",
-    "country": "Paraguay",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324",
-    "ne_iso_3166_2": "PY-15",
-    "ne_admin1_name": "Presidente Hayes",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    ]
-  },
-  {
-    "location": "Villa Oliva; Alberdi",
-    "adm1_code": "PRY-610",
-    "country": "Paraguay",
-    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzU1UDc4S2Z2bkFoM0tKQzZLU3RQMk1QSi1OVGN3dHoxX1pjbkhnNnhwOFplWTZoeVFHaXJwVEZZVVlkRkFFdDFPNl9aWU9UdUVCdTdrcEtPZHY0bFhwdG5tYU5wMzFpUWJXWTc3b0dKXzNnMFVOWVV0a1lQR0h6Q0tLXzhQZF8zVE5iTkRSaXYzVG12bWN5alNaUzVMaWtyOFQxZkN1T2J2TXZfUE12cTQ0YlVrZzJ0Tl?oc=5",
-    "ne_iso_3166_2": "PY-12",
-    "ne_admin1_name": "Ñeembucú",
-    "sources": [
-      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMzU1UDc4S2Z2bkFoM0tKQzZLU3RQMk1QSi1OVGN3dHoxX1pjbkhnNnhwOFplWTZoeVFHaXJwVEZZVVlkRkFFdDFPNl9aWU9UdUVCdTdrcEtPZHY0bFhwdG5tYU5wMzFpUWJXWTc3b0dKXzNnMFVOWVV0a1lQR0h6Q0tLXzhQZF8zVE5iTkRSaXYzVG12bWN5alNaUzVMaWtyOFQxZkN1T2J2TXZfUE12cTQ0YlVrZzJ0Tl?oc=5",
-      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN1lUN3IyY2liM0FCZUhhbVg0NHJ6bmMxZkhTVkQwWkJ3Y2NkT204VzF4NEZVMThZbHZySEo2Z2FBOENPLUxhdERodGo1c0tKWDQzVXNXeXRpNFFOSVFpRTV0eWtzTVV6YWlIM1RIZ0hLOFkwX2NkN3g1OGpYaExsWUotTWFmYkk0bzhmclpTdzYzUVhEWW9RckEzZmpWaXlJR0Z3dkFBMGc4NUh5a1RNVjNEcVl2VFpZbVFHWmdDZGp4V0IzSVFnUkJFUkhhRkRYQnF6Yw?oc=5"
-    ]
-  },
-  {
-    "location": "Piura",
+    "location": "Piura; Santa Margarita, Piura",
     "adm1_code": "PER-567",
     "country": "Peru",
-    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTDlteENwZmdQNWFvU3EtOVhxRXItY0xFd2tmXzkwMVFHV1hQVzROVVlwSlJ4anQzZ3dTNXVVTkJpZENReHdyUVM3Y2lyT3liT1BZOWM5ckpiMmxWRmVHaXF0dUk2Q2dTRFRFT3NsUDBCcnJ1ay0xUFB3cy00WEtrclg1MGRwOGYzZlB5dXNIUXJvWHVHc3hEVFh5bkxYM05TdjE1SlkzU3duN3dkTHYxQU14SV93RjQzM1?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNkIzR0YzcXU5VFhINkJJQWFsVjA2a0lNWkFGX1FzRW1tT2E1X2dqRTE3clBGZ01vTVJ2RWplUUkxamdTbUR0ZWIxRU5zalBFNFJCZVpQb3VBaGE1VUQwWVlySlVWVGFzcFN3VjhBQlI4aHB0SmZiYXBjQ2drNUJvdUpIS1FyNW0tNmpYRFNXTUFydnRqd0tJaGZYYnVfNl9KbF9CcFhmLU5NaFZWOTdmUFdDeTVrOUg0d1B4TWjALyZw?oc=5",
     "ne_iso_3166_2": "PE-PIU",
     "ne_admin1_name": "Piura",
     "sources": [
-      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTDlteENwZmdQNWFvU3EtOVhxRXItY0xFd2tmXzkwMVFHV1hQVzROVVlwSlJ4anQzZ3dTNXVVTkJpZENReHdyUVM3Y2lyT3liT1BZOWM5ckpiMmxWRmVHaXF0dUk2Q2dTRFRFT3NsUDBCcnJ1ay0xUFB3cy00WEtrclg1MGRwOGYzZlB5dXNIUXJvWHVHc3hEVFh5bkxYM05TdjE1SlkzU3duN3dkTHYxQU14SV93RjQzM1?oc=5"
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNkIzR0YzcXU5VFhINkJJQWFsVjA2a0lNWkFGX1FzRW1tT2E1X2dqRTE3clBGZ01vTVJ2RWplUUkxamdTbUR0ZWIxRU5zalBFNFJCZVpQb3VBaGE1VUQwWVlySlVWVGFzcFN3VjhBQlI4aHB0SmZiYXBjQ2drNUJvdUpIS1FyNW0tNmpYRFNXTUFydnRqd0tJaGZYYnVfNl9KbF9CcFhmLU5NaFZWOTdmUFdDeTVrOUg0d1B4TWjALyZw?oc=5",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdldBVmtwZ2FXSFgwaFZrYlY3VlltYUNGM095Ri1kS0FINEVJNmNxQTdwQnFTSEZNRE5kVUFMc0c0M1pPWHNDa20zUTk3cGZycW1OVk5nQTYxZ1FHYVBhT0xvTWpoN205TEpBbFloWXdVNlNGYnFGLVdnaS1RZmY2aXpGZnVDSDZJbXRfUUtwZGtzTVFVeU4tVkN3?oc=5"
     ]
   },
   {
-    "location": "Camaná, Arequipa",
+    "location": "Tumbes",
+    "adm1_code": "PER-568",
+    "country": "Peru",
+    "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNkk3Wllma19ZWDBIX3gwbmVobGpWcG54UWZmZ25QWG1ZSWFPeW04OWpmRVZTdDdpT21GZDZoYXlDeWhJSUZIdEpEazdtbWFrUzBoNGhrdkFrRTJscC1TejF5R2FhUU80SFdiQ3Y4RkhTNm5oUTBtQjN3M0FDb1NmcEZmTTlrUU9odU1pTnlVYlFEaFp2c21rQ0tnaVN0Y0xDZ1VFR2hfQWVYV1JuU0pIU0NnR2hRVEtCWk",
+    "ne_iso_3166_2": "PE-TUM",
+    "ne_admin1_name": "Tumbes",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNkk3Wllma19ZWDBIX3gwbmVobGpWcG54UWZmZ25QWG1ZSWFPeW04OWpmRVZTdDdpT21GZDZoYXlDeWhJSUZIdEpEazdtbWFrUzBoNGhrdkFrRTJscC1TejF5R2FhUU80SFdiQ3Y4RkhTNm5oUTBtQjN3M0FDb1NmcEZmTTlrUU9odU1pTnlVYlFEaFp2c21rQ0tnaVN0Y0xDZ1VFR2hfQWVYV1JuU0pIU0NnR2hRVEtCWk",
+      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNjZ2clFyZ3dlTkdfRTNocHpwS3dqeHBXTVpQT2ZIWm1wbG96NW1OR2VMbjJFZUpBY0I4Z2xsRkFJbkxKY1FlN1RWVUZDa05qNGktSFpiaEZrWkZ5bUROWjRLdnFVRkNJOWRFN0FhNlBJbTFUV2x4Q2N5aUFBNV85V3haZW9qQ0loNkdDNmNNZ0VSSlJ6M0xQOGdfVlh5MFBlbU40Z21oRlNQa3prc1VWM2d3eWZyQ3lRUm"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru",
+    "adm1_code": "PER-569",
+    "country": "Peru",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-APU",
+    "ne_admin1_name": "Apurímac",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru",
     "adm1_code": "PER-570",
     "country": "Peru",
-    "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX05PZ2IxVUx2UDlVdzVmMlNPOG9GeTRSUjRncVBoTWZKbDJUeDl3ZkNkamxJOVd1ZFBIRWoyRmVNR05GeGxqV2JXaDkyTUhtNk9ieHFhbnVOV1huc0xYWnI4M1d4T0ExelczaExaS1FkcGRqLVVMVWk0bjk4UHQxT1F3bTV5QzNpcmVseE9FaWoxNlZocS05RE9MSlhjYjV3ODdpWE1xeWRQWjZtQ214VElIRS1XVnRyODJfNG5Cb01qZXZOaEZKMHpESk53bVh2XzVhS2FyLXhzR0FkQVHSAfIBQVVfeXFMUGZvbTh4MjlsZXpjbDZxb3YyOHc4MDVNX1BkbUV5aWpzakpMOGxEYlQ0NHhoeldYYmRTbkctcVV4X1MxMkNkMC1UZHlubzdKMjREWDF3UDg1ODVSLWFUckRHUmJsYmlOY080Z1JnNVV3YzM0X2tzajhGbG1sWWVPa1laaE1KaGhLOUlaWVU3YkdUbnlsWjlmSWdwS0M1R21XN2FfMXJQWG80eXdZTURMYkFSbmtVME1MRW5XN09CTXk5MDk0UHpqZmNRVFdIZW5wLWk3M05KODBfcEhMZ0FoTXZka3hOZ2dHMkJZOUhIejdjSHc?oc=5",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
     "ne_iso_3166_2": "PE-ARE",
     "ne_admin1_name": "Arequipa",
     "sources": [
-      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPX05PZ2IxVUx2UDlVdzVmMlNPOG9GeTRSUjRncVBoTWZKbDJUeDl3ZkNkamxJOVd1ZFBIRWoyRmVNR05GeGxqV2JXaDkyTUhtNk9ieHFhbnVOV1huc0xYWnI4M1d4T0ExelczaExaS1FkcGRqLVVMVWk0bjk4UHQxT1F3bTV5QzNpcmVseE9FaWoxNlZocS05RE9MSlhjYjV3ODdpWE1xeWRQWjZtQ214VElIRS1XVnRyODJfNG5Cb01qZXZOaEZKMHpESk53bVh2XzVhS2FyLXhzR0FkQVHSAfIBQVVfeXFMUGZvbTh4MjlsZXpjbDZxb3YyOHc4MDVNX1BkbUV5aWpzakpMOGxEYlQ0NHhoeldYYmRTbkctcVV4X1MxMkNkMC1UZHlubzdKMjREWDF3UDg1ODVSLWFUckRHUmJsYmlOY080Z1JnNVV3YzM0X2tzajhGbG1sWWVPa1laaE1KaGhLOUlaWVU3YkdUbnlsWjlmSWdwS0M1R21XN2FfMXJQWG80eXdZTURMYkFSbmtVME1MRW5XN09CTXk5MDk0UHpqZmNRVFdIZW5wLWk3M05KODBfcEhMZ0FoTXZka3hOZ2dHMkJZOUhIejdjSHc?oc=5"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     ]
   },
   {
-    "location": "San Gaban, Puno",
+    "location": "Green flood alert in Peru",
+    "adm1_code": "PER-571",
+    "country": "Peru",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-CUS",
+    "ne_admin1_name": "Cusco",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru",
+    "adm1_code": "PER-572",
+    "country": "Peru",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-MDD",
+    "ne_admin1_name": "Madre de Dios",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru",
     "adm1_code": "PER-573",
     "country": "Peru",
-    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWWIxMzRnc3FpRFBTY2ZkYk1kYXYxYjF0c0ZabGNKVW5ieTVqQkY0a1A4OGc0UWNnV1RmR29HT29pdjdEa2IwQmZNb1NMdHozV2ZhMEJtR1lCNm8xeVhMeFlKeGdraUFEbkdBWWc5SzlDRGhDRVpjd213RUZMT255QTIwLVZLcXFiaWMteUJvSUtSRk0tVDhvWU1JVHpzY2t3czZCVlhfZEdvY0lCQjFBVV9iOWtKTHJVTG?oc=5",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
     "ne_iso_3166_2": "PE-PUN",
     "ne_admin1_name": "Puno",
     "sources": [
-      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWWIxMzRnc3FpRFBTY2ZkYk1kYXYxYjF0c0ZabGNKVW5ieTVqQkY0a1A4OGc0UWNnV1RmR29HT29pdjdEa2IwQmZNb1NMdHozV2ZhMEJtR1lCNm8xeVhMeFlKeGdraUFEbkdBWWc5SzlDRGhDRVpjd213RUZMT255QTIwLVZLcXFiaWMteUJvSUtSRk0tVDhvWU1JVHpzY2t3czZCVlhfZEdvY0lCQjFBVV9iOWtKTHJVTG?oc=5"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     ]
   },
   {
-    "location": "Lima",
-    "adm1_code": "PER-587",
+    "location": "Green flood alert in Peru",
+    "adm1_code": "PER-574",
     "country": "Peru",
-    "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTlVBbS1GcWNzcHRfQWNWMWpMZFZFTXBVcGhvWXhCRXZYdEFRaFNoWWFLeTFZSzBSX3dYT2taRk13OUxxNG5iNUF6b19uNG9WdVlIM1NpS05tYWI5ZTFGRnhwMTVHWmxVRkdFbWk3ZXVBeU5rTWs0eFUydE5tS0FJcmF0bTZadmgzNjFkbmNVRU4zeDFyMk41Tm1qNGs2MHhoVjd6b3BVVkdsSVNteDdGcmdvTmhJcng3N1hMTnB1NUJGUzVzdlM5ck5rZ2pNeTJMTWxWQVhCTjNxYkwxVnoxa1JZNUtzNnFWM0s3Z0x6MnFZQTjSAY4CQVVfeXFMT0FRYkxVWEcxMWtZYlZTdTRadkJHYWhHSExKbURvRU9ORDNZLXhsLUNFenJHS3NQZWFfQzNfMzU0Q014SEZMTHhhY2NHdDczRjJucEJMZkFXWGo5MnJTSjREOFpLZ2t6U05ydU1yVXhjSHBoQU5sYU1xR0RHdDlWeHlPVmhaZGEwV1BmMVpZTkRxLWE2WHVpbmdkVEdBaEhVSnc2RW9uNjdpYWhDR0xtQU1xeFNlTDgyejlqOVdMeWFPRFBFWW9sSVRWTUdhTXk0RHBDeWdZdGFtLWpJZUc3WHIwcHpzbHNpTjRUVi1ZVXp5WGR1aW1YaVpaTVYtUUtaQnFqeUUxdGhZT2xYR0pn?oc=5",
-    "ne_iso_3166_2": "PE-LIM",
-    "ne_admin1_name": "Lima Province",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-MOQ",
+    "ne_admin1_name": "Moquegua",
     "sources": [
-      "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTlVBbS1GcWNzcHRfQWNWMWpMZFZFTXBVcGhvWXhCRXZYdEFRaFNoWWFLeTFZSzBSX3dYT2taRk13OUxxNG5iNUF6b19uNG9WdVlIM1NpS05tYWI5ZTFGRnhwMTVHWmxVRkdFbWk3ZXVBeU5rTWs0eFUydE5tS0FJcmF0bTZadmgzNjFkbmNVRU4zeDFyMk41Tm1qNGs2MHhoVjd6b3BVVkdsSVNteDdGcmdvTmhJcng3N1hMTnB1NUJGUzVzdlM5ck5rZ2pNeTJMTWxWQVhCTjNxYkwxVnoxa1JZNUtzNnFWM0s3Z0x6MnFZQTjSAY4CQVVfeXFMT0FRYkxVWEcxMWtZYlZTdTRadkJHYWhHSExKbURvRU9ORDNZLXhsLUNFenJHS3NQZWFfQzNfMzU0Q014SEZMTHhhY2NHdDczRjJucEJMZkFXWGo5MnJTSjREOFpLZ2t6U05ydU1yVXhjSHBoQU5sYU1xR0RHdDlWeHlPVmhaZGEwV1BmMVpZTkRxLWE2WHVpbmdkVEdBaEhVSnc2RW9uNjdpYWhDR0xtQU1xeFNlTDgyejlqOVdMeWFPRFBFWW9sSVRWTUdhTXk0RHBDeWdZdGFtLWpJZUc3WHIwcHpzbHNpTjRUVi1ZVXp5WGR1aW1YaVpaTVYtUUtaQnFqeUUxdGhZT2xYR0pn?oc=5"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     ]
   },
   {
-    "location": "Casapalca, Lima",
+    "location": "Green flood alert in Peru",
+    "adm1_code": "PER-575",
+    "country": "Peru",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-TAC",
+    "ne_admin1_name": "Tacna",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
+    ]
+  },
+  {
+    "location": "Pariacoto, Ancash",
+    "adm1_code": "PER-577",
+    "country": "Peru",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnJNRU1va2NtYmk2TlNacG9qTUxjWm9Xbjd4S1hHeWNES1dSckZvZzNvSTQ5QWlEOTczOEFmejI2T2N0dmc0TDdjY3Z4eUZUOFljM21mQThYLUZOODgybmJreXViRXdQekdZcUd0VWJOQmxzcVhLbHJHaWVMOFVORzdacG5XQ3ZzRVZPMG82MW5HZVBQajZESVZVcEhTU0lmcWU3b1llOEQ3MkhqR0VrRkNIUQ?oc=5",
+    "ne_iso_3166_2": "PE-ANC",
+    "ne_admin1_name": "Áncash",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnJNRU1va2NtYmk2TlNacG9qTUxjWm9Xbjd4S1hHeWNES1dSckZvZzNvSTQ5QWlEOTczOEFmejI2T2N0dmc0TDdjY3Z4eUZUOFljM21mQThYLUZOODgybmJreXViRXdQekdZcUd0VWJOQmxzcVhLbHJHaWVMOFVORzdacG5XQ3ZzRVZPMG82MW5HZVBQajZESVZVcEhTU0lmcWU3b1llOEQ3MkhqR0VrRkNIUQ?oc=5"
+    ]
+  },
+  {
+    "location": "Pozuzo",
+    "adm1_code": "PER-581",
+    "country": "Peru",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVTFRTUNhcjZWYWgtMEFmM2RKamtVWEIzNTd2aUNfV3VOX01YSzltZ0NkcllacHY4QV9mSkFqRTU4ZUFOX2c5ZUlRWmxYQXptVkkzUGxFU3kxQXpDXzFkQks4NWFQUVJ6TjVqVUczZUc0WTFSNDRYUVl4U09BS0lRZGZ1cHBHWjZqMW1US0lnc3NoUEdRRldDU2tiV29BdXRoaVBmLWlUM3BjZWpOaVlKdHNvNkhjS3BnRXl0MTJvRDMwd9IB1gFBVV95cUxQaXQzd0pOSWdvSUh4eTMzbXdXYkQzaFNzenlpXzlpenYwWmxqbkRoUjlhVmhBTVVaX21IM2VwSmk0RWdrSlNNTXVtazFmY2pLeE53MVVzTU1ZclljN21ZUmVOZjVuMUh1TEpDUWtBMWZYanl0ME0ydllZNmx6cUp3WXB6YTl1S0Y1aDNvRlBZVnRldWFwZkRBV3hFNlhNdEVEcDhEeGVmRTdtRWc1a2xyN1dROUtTWkljenlGWjBabVhNWjRsRDJYSG9XM0RCTWk5dTRoWVRn?oc=5",
+    "ne_iso_3166_2": "PE-PAS",
+    "ne_admin1_name": "Pasco",
+    "sources": [
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVTFRTUNhcjZWYWgtMEFmM2RKamtVWEIzNTd2aUNfV3VOX01YSzltZ0NkcllacHY4QV9mSkFqRTU4ZUFOX2c5ZUlRWmxYQXptVkkzUGxFU3kxQXpDXzFkQks4NWFQUVJ6TjVqVUczZUc0WTFSNDRYUVl4U09BS0lRZGZ1cHBHWjZqMW1US0lnc3NoUEdRRldDU2tiV29BdXRoaVBmLWlUM3BjZWpOaVlKdHNvNkhjS3BnRXl0MTJvRDMwd9IB1gFBVV95cUxQaXQzd0pOSWdvSUh4eTMzbXdXYkQzaFNzenlpXzlpenYwWmxqbkRoUjlhVmhBTVVaX21IM2VwSmk0RWdrSlNNTXVtazFmY2pLeE53MVVzTU1ZclljN21ZUmVOZjVuMUh1TEpDUWtBMWZYanl0ME0ydllZNmx6cUp3WXB6YTl1S0Y1aDNvRlBZVnRldWFwZkRBV3hFNlhNdEVEcDhEeGVmRTdtRWc1a2xyN1dROUtTWkljenlGWjBabVhNWjRsRDJYSG9XM0RCTWk5dTRoWVRn?oc=5"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru",
+    "adm1_code": "PER-586",
+    "country": "Peru",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-AYA",
+    "ne_admin1_name": "Ayacucho",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru",
+    "adm1_code": "PER-588",
+    "country": "Peru",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-HUV",
+    "ne_admin1_name": "Huancavelica",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru",
+    "adm1_code": "PER-589",
+    "country": "Peru",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-ICA",
+    "ne_admin1_name": "Ica",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru; Huancayo",
+    "adm1_code": "PER-590",
+    "country": "Peru",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+    "ne_iso_3166_2": "PE-JUN",
+    "ne_admin1_name": "Junín",
+    "sources": [
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYjhBRGVXUUVrLTVTdDJ6ck05X0F3Wl9TZ1NrbXA5T204N1hweGZVZ09Ra0xta3NmSy11TjVSV1RWVUlLNC1yaWFGMGFoTzNBRDhTbm5sT2ZEcmpFY2FpYUVOMGV2RDFGSkFsc2RDWVp3VTJHQjJEN1FsZjNNVVVYNWs0S19Bd2F1SVJLNHItVFE1dDNhWmZ5RjFxTUN2dG5LSEZHWlVZcDk1cDZubGpHRXA1dG80aGpuLW5Jd3hhamRnQ05YMjNQVmZWZ3VNNGRXN053NDVlXzR6QzFpQUE?oc=5"
+    ]
+  },
+  {
+    "location": "Green flood alert in Peru; Chicla",
     "adm1_code": "PER-591",
     "country": "Peru",
-    "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1VucC1ZaDZzalpLRTVkREEtd1FpTFZBV3dTNVZILW9ENlp0ZTU0Zk9lUUtidTltLXZBQVR4U1Bibk1OdnRlSGhmUmRFcHBCTDZ6cG9RcnkxTWxQdnBnYjBXM2NweE9BcURZd2pQbE1vdFFfa0k4cl8yTE9fSFUwV2hWZ1hRMENFVklfOUtmeFVTYXdZMUlHTF9tMUM1enlGVTJPd05QdXExeHZrYlVzRVpqQTBHdDJMaW?oc=5",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
     "ne_iso_3166_2": "PE-LIM",
     "ne_admin1_name": "Lima",
     "sources": [
-      "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb1VucC1ZaDZzalpLRTVkREEtd1FpTFZBV3dTNVZILW9ENlp0ZTU0Zk9lUUtidTltLXZBQVR4U1Bibk1OdnRlSGhmUmRFcHBCTDZ6cG9RcnkxTWxQdnBnYjBXM2NweE9BcURZd2pQbE1vdFFfa0k4cl8yTE9fSFUwV2hWZ1hRMENFVklfOUtmeFVTYXdZMUlHTF9tMUM1enlGVTJPd05QdXExeHZrYlVzRVpqQTBHdDJMaW?oc=5"
+      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSlNVRG9HdnJ6OEIwT2d5TWpIX3d2OVhxUWZhdjlBWnRVWGpac3U5OGR4X1A5NEVsSV9XbjBhenpmNmZ6MUhqZ2xPTHJneDhCalFaYVZ0bTZjS3cwcWdQUDJwckppa2M2Q0dxZ0tDd05ySVFJc0JZbWVIT0FNYXA4QlVjcGYwdHpISWpwa0szTHRlNzVod21vUFpQSkw?oc=5"
     ]
   },
   {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "SGP-4871",
-    "country": "Singapore",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "SG-01",
-    "ne_admin1_name": "Central Singapore",
+    "location": "Deir ez-Zor",
+    "adm1_code": "SYR-142",
+    "country": "Syria",
+    "source_url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUlg4WXJPQTJuU3JHZ0VUTjIzRk1NSFdUUzYyLTVJS2JTNjA3SS0yX09xY1VJY0kzNHlmVHpzbHFHTW9LcTlITFFJMmdyUGVyVklhYmFhbkMxTDV2ZjdJVjdHbWExdll4amo3SGw1aHV4czhsOUp2ekZhN29zY1RmdlJqMXR3ek1UZThqNHJGRkFTaFZERk94cXh0MDBpQWxac2V6UXJtSWZKUzIwcmNrYXh0dDktTlFFdUN4SmIwQmJCWW1tcUk1T1lGbTBZUm1vUFBjeXkwMXpPeTB4YWl4ejJPMUJoZFBLSl9rMU10MXJyUXM5THJpN2VabkFLT0cwSTJUNGk0UjRMdzJSVU55cnh0M3BxczJBbzF5ZURHM0JmYk5QZ21kTU9FUmtRMGs1Qkcwa21qYTV0UXczYVdHS0VlNUV2WVE?oc=5",
+    "ne_iso_3166_2": "SY-DY",
+    "ne_admin1_name": "Dayr Az Zawr",
     "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
+      "https://news.google.com/rss/articles/CBMixwJBVV95cUxPUlg4WXJPQTJuU3JHZ0VUTjIzRk1NSFdUUzYyLTVJS2JTNjA3SS0yX09xY1VJY0kzNHlmVHpzbHFHTW9LcTlITFFJMmdyUGVyVklhYmFhbkMxTDV2ZjdJVjdHbWExdll4amo3SGw1aHV4czhsOUp2ekZhN29zY1RmdlJqMXR3ek1UZThqNHJGRkFTaFZERk94cXh0MDBpQWxac2V6UXJtSWZKUzIwcmNrYXh0dDktTlFFdUN4SmIwQmJCWW1tcUk1T1lGbTBZUm1vUFBjeXkwMXpPeTB4YWl4ejJPMUJoZFBLSl9rMU10MXJyUXM5THJpN2VabkFLT0cwSTJUNGk0UjRMdzJSVU55cnh0M3BxczJBbzF5ZURHM0JmYk5QZ21kTU9FUmtRMGs1Qkcwa21qYTV0UXczYVdHS0VlNUV2WVE?oc=5"
     ]
   },
   {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "SGP-4872",
-    "country": "Singapore",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "SG-05",
-    "ne_admin1_name": "South West",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "SGP-4873",
-    "country": "Singapore",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "SG-03",
-    "ne_admin1_name": "North West",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "SGP-4874",
-    "country": "Singapore",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "SG-02",
-    "ne_admin1_name": "North East",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Green flood alert in Indonesia",
-    "adm1_code": "SGP-4875",
-    "country": "Singapore",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253",
-    "ne_iso_3166_2": "SG-04",
-    "ne_admin1_name": "South East",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104253"
-    ]
-  },
-  {
-    "location": "Lat Krabang, Bangkok, Thailand",
+    "location": "Bangkok",
     "adm1_code": "THA-416",
     "country": "Thailand",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kSzh5VHU4c0hPTmVJLVotWERNTndfSlV3REZOdERxQmxCSjNXZUg2cTRndW04bDlWLVRIellmWkxhM2otZ3A1QUxDd05SRGtZTmtOb1lB?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSHpoOU5MZEVVc3BLQ1B6UE5KMjJ1QmRtLTZ3TmhfNUNLNmZyS1lmbGlva0t5VHpsZFBTVFFCTTBrLWxNd01tMFFqZnNDeE12SnJhUzJsNDBzSmJDcFdCejNaRXlxelZFLURJMFF0alk0VzlCd0tPVFQ4bkEwc25GVlZCMWRhYXl0VnJRQS1EbmY?oc=5",
     "ne_iso_3166_2": "TH-10",
     "ne_admin1_name": "Bangkok Metropolis",
     "sources": [
-      "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kSzh5VHU4c0hPTmVJLVotWERNTndfSlV3REZOdERxQmxCSjNXZUg2cTRndW04bDlWLVRIellmWkxhM2otZ3A1QUxDd05SRGtZTmtOb1lB?oc=5"
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSHpoOU5MZEVVc3BLQ1B6UE5KMjJ1QmRtLTZ3TmhfNUNLNmZyS1lmbGlva0t5VHpsZFBTVFFCTTBrLWxNd01tMFFqZnNDeE12SnJhUzJsNDBzSmJDcFdCejNaRXlxelZFLURJMFF0alk0VzlCd0tPVFQ4bkEwc25GVlZCMWRhYXl0VnJRQS1EbmY?oc=5"
     ]
   },
   {
-    "location": "Rayong, Thailand",
-    "adm1_code": "THA-434",
-    "country": "Thailand",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lWWhjWEh3YlJ3YXpFYldyQ3kzOHd6aUFhdXN0eWNzSUhnMWp0ZUp4dHBsNUxSMXJGbWVFb0Y0ZW1OejlkT05NYzExZGlQeEE?oc=5",
-    "ne_iso_3166_2": "TH-21",
-    "ne_admin1_name": "Rayong",
-    "sources": [
-      "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lWWhjWEh3YlJ3YXpFYldyQ3kzOHd6aUFhdXN0eWNzSUhnMWp0ZUp4dHBsNUxSMXJGbWVFb0Y0ZW1OejlkT05NYzExZGlQeEE?oc=5"
-    ]
-  },
-  {
-    "location": "White Scar Caves, Yorkshire",
-    "adm1_code": "GBR-2140",
+    "location": "Somerset Levels, England",
+    "adm1_code": "GBR-2045",
     "country": "United Kingdom",
-    "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN2pCLVFQamdWOXV3S2FMLXNzWkpVWmRiODFxUGV3STVJQUZpSHlyM0RfemR4VlQ1eWRPWWZpTDJWTXJNSV9GTEVXWGZ3S2VoWkV3Y1B3LWp4azYyUHBQeksySnNqc0RBWWZDbndtSFR2VlQ5a0dLa1Q4bzBCZVVETm1mMzRCY2N1UlVTdlVlSHZuZEx2TXo1eWxXaGRrb1ZENDJoelJkT094UWg5ekdrZnJPMW9lVnhnUldnQUE5djdSSWVTN3ZkUWNHYUF3OVpidWREMFZR?oc=5",
-    "ne_iso_3166_2": "GB-NYK",
-    "ne_admin1_name": "North Yorkshire",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTlpVNXNFZmJER1llS3NHZElhc3BaM0FTTGUzUnM2WFdmM1F2UGlhT3o4MTlrTWdPREpmOV90Tk1UbTlfd3NQbzg4MVZUcmRrLUs0LVZPLVFyWkZhcGNrdlhPZG1wbUY4YS1xZXZ2OWdvVUYyam9Rc0NLNV9pdFBiUi1qaUJUeV85NmRSVlVwZ3U0NU81NG83dGJPaVNQQy1aeU5KNVlDVmVTZExBUmN3Nmd0UUFGQVZHd2c?oc=5",
+    "ne_iso_3166_2": "GB-NSM",
+    "ne_admin1_name": "North Somerset",
     "sources": [
-      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN2pCLVFQamdWOXV3S2FMLXNzWkpVWmRiODFxUGV3STVJQUZpSHlyM0RfemR4VlQ1eWRPWWZpTDJWTXJNSV9GTEVXWGZ3S2VoWkV3Y1B3LWp4azYyUHBQeksySnNqc0RBWWZDbndtSFR2VlQ5a0dLa1Q4bzBCZVVETm1mMzRCY2N1UlVTdlVlSHZuZEx2TXo1eWxXaGRrb1ZENDJoelJkT094UWg5ekdrZnJPMW9lVnhnUldnQUE5djdSSWVTN3ZkUWNHYUF3OVpidWREMFZR?oc=5"
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTlpVNXNFZmJER1llS3NHZElhc3BaM0FTTGUzUnM2WFdmM1F2UGlhT3o4MTlrTWdPREpmOV90Tk1UbTlfd3NQbzg4MVZUcmRrLUs0LVZPLVFyWkZhcGNrdlhPZG1wbUY4YS1xZXZ2OWdvVUYyam9Rc0NLNV9pdFBiUi1qaUJUeV85NmRSVlVwZ3U0NU81NG83dGJPaVNQQy1aeU5KNVlDVmVTZExBUmN3Nmd0UUFGQVZHd2c?oc=5"
     ]
   },
   {
-    "location": "Green flood alert in United States; Massachusetts",
-    "adm1_code": "USA-3513",
-    "country": "United States of America",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "US-MA",
-    "ne_admin1_name": "Massachusetts",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yLWV4VG03enE3RXJBYVBhN2V2UnBUUkFoMmpaRmtuMFhGcklFWlRDd3pMVGNVaDdRakt5Q2h4LWx5cXlkTnh6Q0ctMXM2R244UnNzVGRoSjNzNGZzRDlwMy1NX2IyS2h4WW5TZktjQW10azZOR3J1bmpZeVVUaTA?oc=5"
-    ]
-  },
-  {
-    "location": "California; Bay Area, California; San Luis Obispo, California; Rio Linda, Sacramento County, California; Hayward, California",
+    "location": "Green flood alert in United States; Orange County, California; Los Angeles, California; San Luis Obispo, California; Southern California",
     "adm1_code": "USA-3521",
     "country": "United States of America",
-    "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNek52WU9sZEdYZ05qVzVFOWNnNl9zX3ZQaDJxR25nQUNudWZaOHMwLWRULVh5Njk5XzJkM204N1ZheHJCS1llaEsxMUtzLWVnUkdMUlNWbFJqMXpuaHZXUVI2ZlU0Q0ppcXp3eVBMQ3YybmVxRG5wOEw5OVZVX2cxZDBEOHhwY2tqZ0ZmTU03NXJkQkxyOUhTY1lRNEZkM1hqUnhBRW9jb2RvdUtxUlp5RVA2enNxUzFzOEVKaWl1dmNjLWNfcGc?oc=5",
+    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
     "ne_iso_3166_2": "US-CA",
     "ne_admin1_name": "California",
     "sources": [
-      "https://news.google.com/rss/articles/CBMixgFBVV95cUxNek52WU9sZEdYZ05qVzVFOWNnNl9zX3ZQaDJxR25nQUNudWZaOHMwLWRULVh5Njk5XzJkM204N1ZheHJCS1llaEsxMUtzLWVnUkdMUlNWbFJqMXpuaHZXUVI2ZlU0Q0ppcXp3eVBMQ3YybmVxRG5wOEw5OVZVX2cxZDBEOHhwY2tqZ0ZmTU03NXJkQkxyOUhTY1lRNEZkM1hqUnhBRW9jb2RvdUtxUlp5RVA2enNxUzFzOEVKaWl1dmNjLWNfcGc?oc=5",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVFOV0JZY2FBcUJDNklRcnIwaTlFX2hrbURKUHYxNEtxVlhYel9ybzZBRmRIcm03ckxzc1NHUWRNWUd3QnVGWlN3dWdnSnhoZ1c4YUphRklyYnIzSDE1VzJYR0tCaGI3ZDJ0azZMalhmbERpV3JTOWJIQ1pGZU5zVE1zdkd0U1AtbUJnODA3Wkc4UGPSAZgBQVVfeXFMTlE1S2o0aW02VzFVX3ZjRFpPWlVLa0lubXNqQkZidWhBZ3lfaFV2VDZyODMxbFNsc1NyQkZsZHBDNE5vNE5NTmswTzBNbkROVF9WSi1YclNZV3ZKeGFDMU9XUnkzM21hR2NOX1J3Q25wVl9sYXUtVWN4Zm9TOFZMUlkzVjNITFlFRWQxYVpVcWxXa3U1S3lVa28?oc=5",
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOElUS0p2M1ZLSTV4cEdHOUpyMmM1dGNrNm12N0FDS21EcExWdHB2RlpOdGktdmpuSmg3LVl3U1VFQmVCZmR0YUtQUDRXczZGUlFEdGJ4UE9pT2FzVl9Ec2lrNk90MktUQ3I2WW5SZTl6OVlEc25jX0MzMWxEUmZ1MjZaSUpMYU1oS2MwNmxlRjJnNEZMZl9z?oc=5",
-      "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWsyajl3cGdNV1F0OUZoMEt5dkRTUFR5eW5lT0l6Y19DNTRnc3F6UU5rLWdmR3dORHBUTkJDa2M4dUxVa2N2YlM2WVBLSVN0SEsxeHRYeEV1YXBsT1lSVmFFTTgySVJPVDFkc3hnVUF2N2g4MVc1bUhCSFhCeFRybFBtd1JIdG5jMG1SNkc5NEJ2cTNzZzU2RlBtbXpJdHBOeGhF?oc=5",
-      "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oY0hreEhib2xuZlM2S3p1UFBONG14ZW4zZkhLQzlHQmx5SkdSNEJob3lCaTRCdzluWFhxNGxtN1dubVQ2dHVUdVVoN0pfRWNqdmR0ZkZ2Q3ozUU94R25PY21OUGx6RmpKcTBreWF2WUlVODdJTnZNWdIBeEFVX3lxTE1KUXlFcGt6Njh0cVAyQmZYMGhvVVFic1ZKY1JVSE9DS3lJYTBGanM1X1lhcUJ6NWtaOTl2MnBjOWo3RWw0UUNfSHNaTTlFWC1uMlpZME9xd3BMUkFrYV9LUkc4Nm9wNmFveG1KUTVuRHRzbVFqRll0NQ?oc=5",
-      "https://news.google.com/rss/articles/CBMimgJBVV95cUxOLWtYUVA5ampweEZMTm1yZWh5ejFDN3lITWRyZnFKUVNCcC1Bd1Z3bThDTUx4TlB4UUdwUW5fQldGTm9JRW5PYzJFNjhPd005S1NERnR3YV84OWxaRjN4SENWTUM3bFhWcXJ2d29za2l2U3VxR3E5TlFQdFhHQUdORVVqeGc1SVE1N2JjdmVZS29WZUZWTEJ6cDY0QWNLUDNqZ1VmeWM0RGYyYjdOSnQxaHNKbHZqU1F0R0NSN19KMHhzdmJwQW9rLUEySUIyXzRUUTZxNWZpSmhWS0lKRFpTWUc0ekxubXREeG00bzdITFhYb1BfVlZFUWplR08weENsQ21naTdaak5Da0dBZW84TlFfMDNWUG9iREE?oc=5",
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmN2X29OZ1RDbF85dTVrcGZBMnZzSFdwcmEya09oMHlxdENLbUhBNFVZV0EzcnotWjAyZlVrWk1UVWsySGN5QzVJX1V3NlRITUgzODExdXdhclNRNmtTRmROZWJ2ajZyeWJ6SE5iSVptZHVQOWd1Vl94MnhIbUVpM0Q2dFo4Uy0t0gGQAUFVX3lxTE5sYzJRRTJreVdsSUFqa0o2dmtFc2Z5Y1VLS0I4a201S0hBVnExNzQ4TTZGMENJazduT0dxWDl6Z1JBUkwtTHlCMWlCQy0zODkzWmJDYmZzbnRpNGxOOWJJNkpKUW5yUjE5cy03Y3d3TzlQcGxiOFUwVmczakpxQ1FvLS1sUUNrMDZyZmZHeXpWUQ?oc=5",
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT091OWxoZldKOTJkV3V6dVltWlJjM3JJajFpTDhhbU5oVmVmSTZXX1R3WEtRa2hHdUZrZXVmdzFhQk5KMm9FOHJ1TVhsLUJzUlJLZ0N4dzFMLWhJdUNMQWxtVDBDdTgwNTFmM1h4R1JwNHlxcTliY3JuZzc2a0Z4TjQ1RG0zS2xuZkpac0FNTlpNTjlIbG9ocWln?oc=5",
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTF1N05faDNrOXdndGUwOXhNMjhXRWRCZVVuSmVDVVZWMTZSbGd4QVhRV2NmM1djVHpXdktlUG9ZdVZZSVJFSXViRFlaX2ExVThTVlhOZ3dyekhyRGFiMGhOUnBEWFpXVG1OaGpFVlpnRUM5TFdJUnVEeU8zQm9zUm9TaDgyTC1uTnUxQVNMYlR6X0lXVHhaY1J1ZC1uYXNHbkZTalJfUXI4bXFPNlRaVjhwSGVoclpoZlA5SUZtSGpzdw?oc=5",
-      "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1SmJOS2tXdjhtUV9ja1RuME9nZktnSkJ6RHZYRWtNNHBqemc4b0pPa2l6bEU1Vll4OEVaUE1yT283THlTUGtIYlVpd21OQm1hNm9QYXNldG10MThUc0lkdklWcGExUGZpTzNwZFEtVQ?oc=5",
-      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQk5aUlQ0QzRySlppSlpfOERUcDJOQ1lNbDRpTzVESEJMRl8tdlEwbE0tS3hTMTk3YXMxTUxWbUJ0b0tFZlRVdldVQ29LeUZZTkJQZ200aTNJRGxMSTZmVnR3dGN3TTg5cTZzZkFHVmdMLXNuYndSOXgtMXlZLVFCYmJyM2FaT093VmJF?oc=5",
-      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY29oeVh0Q2dLRGF1QTdBZnZaT1BFUG9COENXSmJqTURJbThBenV5RTVZdWtRY0doRXhBTE1jMzBNSDdSWDBvSlRNbnQ1TVZVUTlPSHg2bGZyWFFrZHdqWWZLN2l6Z2RhQk1pdWR0anY0STVCdVg3Rk1ycnltMmZSZ2RYZms5bXRUWUxtbEF2MVZjQQ?oc=5",
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTE5hNjdoU2JxX0E2a1QzVnNOeFZubnhDdGJmUEhEemFmenJmbVkwU3FNeWlyTFZmZ0NLMk1tRV84ejZSWkdnSXBRMkl0WXQwcW9qU3lGcVF1eDZ1VWJPUHp5TDdQc1FZZ3poUnVCaGJsMkliZUhFalZPNXIzd3U3WHNyelZfZHJQcHRCTzFLbzF3T2Q5NGN0YzNlV2F3TFE?oc=5",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91d1dReEx2MzVna1NoOFV6Z2xkeTVhM1NrSGZWUURKeUZ4c3B2U0R6RFMtNzRXRndtMzRpN2lVTXVHRWo0YjhDeWthRHQ3QUxVV3NoS0dycnFVTEE?oc=5",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtN0xzelhSSzZlSTMxeFIwVGdHMmE0MGI4NkdBUUhWZGR5Zy1hXzQ1MFlMaXphbUQ0bExVdW9zdzhYTU5YS3NHU0l2WE9XUXNDWlRKWjJZZkJkQVU?oc=5",
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tN20td0kyTFFrdnFSem8tN0V2M0RZLTBTTTh2eS00Zjk4ZzNyenJqcF90RXJ3ME43X2JrRFl0eEtldWVXREpGVTB2Sy1WVUVNZ3lmYTjjUURYbWVTLWpzWGZGQ0NIVEF5ZHBHYVVGLXM?oc=5",
-      "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONj",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjFrLTE0eXg3MHJzbUlmYlV1b1BZV0ZuRnlSWXNEZHAzbld4cWNtNXFQRGQ1SFVUR3dYLUtRYngxd0RZYmNxM1hVZjVJLWx6MVMxSDBwNmw1QldSOXJxNmR1aWNEc0JLcnBrZkdfMlNIT0FlbWQ3ZUU5NVBBTTd5RU80Y2wwR1J5c2lyQXFxa09Gc1NsakJGaVl2d3NnblR3Uzg1RVI5aENPS3Y2UHZTX3RLSjhnVTcw?o",
-      "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMkFlN3pjelhDS3paMHdzMkEwNWxYbk43LWVOaW9RRTB1UzNZcFNOeV8wZHlqbE9HUmlCZDkyZnNSaWJfeGZ2aFF6V2xON3g3cmhUTG1DWjRDTS0wQml3dUFTSTl6MlI3VmV6QlVDUWZHcVQyT3JiMS03T1F4QWVFa3EtMER3ckNIZk1BOHZmLTlRUGFuQmVoV29jR1hKa0M0SzhCRmJDT1QtaGF1cjFiYWRFWWl0VHpIVkhQaS1NVQ?oc=5",
-      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcDlHMnV3OGtWRFBTTkh4NHdUQ3ZkRFBPbE84V1lWaXF5dE11TW5KREIzeDRHSUQ0YnQ5dW1hWXFsRXR0S0NzS2hyS3hlaElyMUdTVXdrckJCRng1ZUppeXotenFQVWpPWFlLT0ZSY1BwS2E3elZLRVpEUmtoMU45MVo5c29ERGNIbzhzXzV2MW9jTURGYlJsbTF6ZUlQdnhJYmp3cEdSbkxyTDc1dHNvalpJRkNVZWcwUVVKWmR4ZzdWbzk3M0kxdmtBY1JPdVp5dWthclhKVWZyejI4MDRxS1laY1cwaTJsME5WcUFn0gHzAUFVX3lxTE9jbFdTVWxkcjN2dnR4R0ZrTHJGY2I2UGJuWlNlOVNtMlNTZUpEcEhRM1dYeWZHNE1UWWNoMTViTmtLczFsUU00OXZ4N01IWFQ3cW5nMXVfSFpEaG10VUtxRXpkcmRuSjFtR3VaTXoxWXRfM3IzaFFSSFQ4T0ZvTUdLUWZOdHp2SGN3V3lCbjl0NV9CdnFzNjE0Q2psWlZoZUZSYWVXQlZ0ZmpwY1Z1SVRYMVB5NzdEWWJKOUdhdGUyMWpXbnZRYVZIczBvVHN6d2JtekVjdTVKMWRRV0k0MFhNZWxlSnA5ZmtqR0UtMmhta3d6UQ?oc=5",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTRHSDA5M3pqN2xhREtwLTZiSmdKcW1mXzRMOWpQMmtUdzQ5dWwydFNDYjloaUdyeEVLa2ZtUG5Cc3oxNTcyQ3pEOVNoNFR4anhtVEE2MXhETDlpeTRXZnpueFBQX19BT2FfeVlFNzZfbnRPNm5KeUs2bWFzSEswOXRRVGhyRWJ3eVJUMFBxcFA1QWhjYWsxS2V6T2FEc21nZURYdXJDc3UzaVdvUlBFemtoUkUwQ1FYY0dXRNIBwgFBVV95cUxQd0hMTFNSeGY5NzZkeUMtd2RoQnhHbjg5MVJuelNORVBaeUtYMFMxSkRfeHVraGJRS3hNSzYyUlJ0cVR3T2JVT09WSHB4MWw2SV9BUHBUTnJHVlhWaDNrRF95d1FVeWpmcEljZFlMUy1RcWloNHRtS2VTWTRVZlk0ZjZqQ3I5dnZyalJwMFpXOU9PQldES1ZOZ1NtVENHWmZXWVFJZ3ktSFVOZUlPODdFUXBTZVdFdndkMENVR1BvZE1idw?oc=5",
-      "https://news.google.com/rss/articles/CBMieEFVX3lxTE95clIwWms3cEtFX1J0OGxBRnB2RXNLRVh5aW00R2ZNb3UzRTdHUTRoS3JCeS0tX0x3UlVRVkt6WXd0OHAyQ2tTWE9McjdiaGVBR1pGTkVKd3VEWlV6dFJlMFFYeHE0Q0VRWHFKYmNvX25remRIc1cwa9IBeEFVX3lxTE9LbkV4d0JDdmVrMDFPRHZCUDZiOUlmbHl3RzhIcFpWdGp4OW95WWtYVkpjMFh6eVcyUWZYVi1Wd2t2dGltXzI3RXJSNC1lTEY0TFB1TGVSbmFTZHNxYURLc1VTdGhtOEZpaUF0QTFHNTBXZnVLR2pONw?oc=5",
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFNTYVQtdkczVHo1ZW1xT0p4MzhJRjFuVzZxbUZudHhTX2RLTzhVRzR0bkh0R1liTXJGTzdWcEdqeFNlaEJTcjlZcFNnRGk2YS1yaTlRcVJGTGRRaFVtS0VJRlBCQUFWZDR0VkhkVDdZVURFcVRuVTZqTGZNWlNmbmUyUURrNHFC?oc=5",
-      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLWJkd2VtRzlPOWZpN09XdFRPbXB0X0xTUEhtaW9JSkJyR0xJQ0doR253eU96RmF5Mi1kOXFNUWFiTGM4R3E1aW5rM0Faa3RhTFNVb0RLN3kwdmdXa3V6V2JTRXMtQ1pRUkV4NXFhOUZWc1V4S0hjV1YzVjdmVXVOUmNXeU4tQno1VWJvdmFLZktIdzYwNU8ybHBzdHhWRW9ndHhjVmRTelo1Q3IxVXdOc2VYM0V2UU94SXJWbXk1YkdCbG8zazNuOGRWNlZpcjVZRnlLTjZPYmxBUDZ4ZFHSAfIBQVVfeXFMTlFELXBrZlRQLVV2Zzl4eTZEdnlSbms0UzlUQU1MeDJOMTFVSDZ2SngwVVd6RlJfQTV2eEpZOW14NVNLTUpzeTZyUk1MRi1fVWVKdWx1UVREU2xfT0ViZV9ubGY5VW9hdHZIX25Eb3lxT2NZM0tFTEN0TjMzcER5bHFLampGVVRFOGE5SUVINldVNWZST2lVVXRSZjl5bDFQdkxZVXZnRXRfY3ludUNxY2M4bWZ5czlLMG80clFGcTc3cVc3UnlQX1pwR3E4SHhhTGM0a0dXT2hUbVV6VkpGVEpQaXc3SV9CRXA3Ynd4cDNvYnc?oc=5",
-      "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY09aYW9lY1JEWkRYWXNJLUxlNmhBWmtYWkNZYW9LcXFORnp6REo1LXl0MElKVkgwbWY2V3Z2Sno3SUZfSzdyZVEzUEVMT1R1bmh1NHRGZG5meEctWkNMbU5NRTJObFVhUVdpeTliWVZVOUZCZEttX3otMER4RVp1YmJSdExWNU1CbWlZQWtBZ3Vrc2Q2VTJYVTlvMks1MUVEbmZTVU9SMGhWMXVLOEFUV0ZaQdIBuwFBVV",
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1Y1cmRJdzh3clVhczVFS1VuQmdPSVVfZHBYWE1ET1hCUHBlbnp4SnkzSFgweEk2b1JYOTlMVXJ2U2FCSGNfQURfRVdBcUM0VnpvajF1d2FEVTVRZWZLYkpTRGxXOVhsMk5BVnBVYTVaWDJkYW0wV0d5blBNYjBubWhhc0dpOHg4czlkLWhIU2hfTjc4Ql9jVnppMjRHSzdMckRiU0poTzBrMXprdW9wZHpn?oc=5",
-      "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb0NZS2h5SVA0dTVFMjdVMVVMQXlqbFJ4MlVES2VSRThIcnI2ZUJsTGRmTGprcHhaMXhuZGY3Q0NVZWZoV1c2U1VINDdLVE9Na2JKUXlYYlh4MlplUXdWc1JfWHUteEhRNnRNZTlseV9Gak9ndXZsVzJIbHFNcENhR0JiSVdBakN3ekNzbVhYOUNyVUlRbGI1cjByaFk5V0lta0NvSW5YOURLZTlaV0sxUmRha1pUU2JRXz?oc=5",
-      "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaGstYmswZEtrdGhBbHJLQ2R5MUtsc1RZZWdWS2NWZ19wSTNHdUhzQWRXdTRfZFJ2TFY1X1hycXZNVmo2b0RSb1I5NlV6QjFzNlU3WTlkUmpqbTItYlpDOGRLRFNlSlpxYk9DU0pYSEF5eWtJcDhheG5peDUtWHlQX2NpdUE5OFRxcDZTeDJSSC03blhfMVBMSjNQQWtBdk52MklZVHdGcDJXVlVfRGpwNjVhR3VzMmFaN1UzaDhCZC1XRDItNlhSa3h2VEVEWGRfVDJ5NkFtU01BbUtwMjJ4ekdWU0pFeExnSzdDczBBSVI?oc=5",
-      "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcHZiS1pYdkVFaFdTYzJrVEFPcjlqakxCNHI3T1M3ZkVqY3FqakI0WmdoekRMbUlZblZBZnZSWEpBdEtIS0JENXM5RUh1V1BycWI5SjN5bnhSblg0SHZhdkN2bTRmenVzN3pnRmYzVGFlSS1UOWp1X19XY1RfYmdEN3psVTQ3Y1JHeUlraXhyek54ZkwtYnFrT1BheVYyZzNaa05sUnVyM2dLeEI1NzQ1bk1JaS1TS2REaTFTVjhMWnZFVW5JTktOeWtn?oc=5",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUjUzQkNPbmN5djZLeUxVTXhtVnJRWVlpc3RpdXZxeEpxeWEyUUZfdW11T1RGMmdBT0NzT2MxblFuTEhOWmdmckNOWk5zQndkZjJWVXRLdXo2eGUzV3JZWWxUbHFqUGN3WU03RHdyWHdsaFpOcWVLTTNpME5KeVc4aWZlVEdhRW9VTUw5QVFkQm9DdHdhSkt4QnllLUdUNlprN3NPSEtB?oc=5",
-      "https://news.google.com/rss/articles/CBMiqANBVV95cUxPdENUUDNqYWpFT3BQRmp1MGxxd1FNMnRfTzByRDBYc0Y3NXdVNlN5NWNsczFyT1B3OWt4YUVQdnFRcG5lenZySmxQckdac2V3SjVyN3A2NGQ2M0dmY3Nxald0WG8zdGdmeEgwSVZaaHhGa3hWNFdaRVNveGJZZ0hVWXFURC1qdUQxQjZRS3BhdXZDWlcwbUwyM3RxdE8xbGM5aFNaQVRuWGQzdy1tZWtRQVFSSHN4R0EzRmRTeENNNGk5eU52NDdxRGg2cG16NmFQMTN6OTU3QXFmU01GU2xXdDJ3aFBZZ0hHUUktU1YtTTdiWDRWOE13V0sxVE9RenF1T3Q5NjhBMmxvOWI4RVhieWdlbnY0TzhNTXhxcEp3Z1d5X1BPc0RORVMtaldrV1VDR0J3bWFLci1NYWd6Y2hwZVhTd2dEQVk4YzB4TDVPRGc4d0poODVUeV8tcVhsU2RiX2NRdElVZWhZc1RTVnZrMUJmUlU0RmFKODhHaTJ2OE5KTTNCdXppTlF3VzJRVVFobVNKX2xCN05aWGd5X3lEWmdBOGJuRXE2?oc=5",
-      "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNejVBNEdMQkdGX1dyMGFoOThWMzFoS2ZHUUhTTFo4ZGpTb1pwd0pEdGViZGkwMFJXRWlxNk1nbDNqN0Nxa2dmT0w2VmpRTHVLdU5aY2s2WmJhdV9DbzVBbkZjb3l5MGJOR3BVaXhtWFpEcmUwd0dhYmtRZHNITjZqdnlfX19FNTF0dGxzeXE3Qy0tZ3M2MDMzcHV2QkVuaEtXUkM4MmxVUFA0QXFBdHhlUkk5VnVWbzBlSnNpUnR3MkRHRnBsRUxqcHZtN25NWHRPVFFzM1JHLTJlOWloWWtodklLSGE3Y3JuR2UtZ0VpamcxX2hULTA0RDAycWFzQmlaR1JlYk5kR1l1QzRoc3NkT0ZGcVNlRnRjeFMwbV84cXMwM3ZkaktCbFBQd2hJbE43aEM5NEk4RllDYzZNcXdJQTd4VVk2M1ZWbGhqSkRvcy0tSGxZV1Vr?oc=5",
-      "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WXzROUXVMdFRuc3pFblplc3dxQVFnWnRxQlEzalp4d1JMcUp5U2Nzc3ZsQjhvZGJxQVlic05IMzNMVExHSVBN?oc=5",
-      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW1TVzdSLUxWbHNJYWJ0cXZuTWpTMkRRQndWNXQ1Zi1rU0tPU2E3dWZ2MHpZN3pNRThmeWhCbEM5NU9ZZklua21ZX1J6Nl85MjJQNl9GVS1SR2RIUGNkUGNFdmhZdUM3RUp2V3RuTVJsVHRzZktfMmNiY3VMV2t6Yzg4c0Y2eEx1VVRrVFcwYWFFTWNMNEFUNzBNbWw?oc=5",
-      "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WMkhqYlJmWnNqeGY5bUd4YkRhNml6QWp0ZGlVM1Zyakp4YWtidDdwNzItRGQwdFRCWlNuZ1c5akpfOXBuRVctazEzYk5UcF9DN2RhaVpLVldkck5TckZ6U2UtNVdjeE1jR3lxUXJR?oc=5",
-      "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qRno0ZGdEUTQ0MTJnUlFjYzhocFBRRXFkSjR1NmE1cGZUbEJvLXRJeDJaNVUxV1pVZmI1RWZmcUVpWERQdFpsV2RjUUYwektlSzRXNlUtemg?oc=5",
-      "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzM5NElaZ3REdnE2Mmc0UTNtMjlVbzVsdzBHNXNiNGFOSm9ldU9JcU9wZFRoVGpUMEUyLTRfLWp5Nk43QmJtUWRucDl1MUFUbXpEYjd0VmxpSXBnYmxVTDRvcEdFS0c1NjdwWVZEMW5EbHJfbk5iZm1fSEJRR1BKcXFKMURpNWVLRmZ0dGlWa1hPNUVjY19WVQ?oc=5",
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR3BJNU12SHBFelI0a0RBdFdMdzVaYzhYa1VrWWNnZ21BTS03azFDZDQ2bXJDeW5zLUhTUENJbmJFSGg4UlFQamtITlpSN0Vza0tMSHp5S1ZaTk9KWGRFZ0lBRUNyeml2dUVodzNtS1JZV05Rem1fbl9mVm13M0JSdGQ5eFFzQnJmOWVQS2txUjJyWVRPb3ozaGZleEJ5N1lpVXpIN2wwMWdLc1BWQkxkckhmSGI1TnZidTczN2NfSV81UQ?oc=5"
-    ]
-  },
-  {
-    "location": "Green flood alert in United States",
-    "adm1_code": "USA-3537",
-    "country": "United States of America",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "US-CT",
-    "ne_admin1_name": "Connecticut",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
-    ]
-  },
-  {
-    "location": "Green flood alert in United States",
-    "adm1_code": "USA-3538",
-    "country": "United States of America",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "US-NH",
-    "ne_admin1_name": "New Hampshire",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
-    ]
-  },
-  {
-    "location": "Green flood alert in United States; Warwick, Rhode Island",
-    "adm1_code": "USA-3539",
-    "country": "United States of America",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "US-RI",
-    "ne_admin1_name": "Rhode Island",
-    "sources": [
       "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWHVBX2Z6NVFQcWlkRDBPWllpX3dRNDFjSmZmOG1UZE9tQTRraXctQWhzd0VCcUZRdzROcTVJWVB3SjluQUo3WWpjYXdzN2luR1hwS0stM2dIcXZ3cHI3QXZtSFpUeU5vUHNadXlJcHYteHc5bmRpdC1sVFB5THptZmh3SnQySl96NlhpWmJxb2M0ekpFTUdPcXk0dXNZN2Q3LWQ5Mkh5N0k3OUNnbkVwN0xsdmRyZGQwcVlMMHYxMGZLdlZEZUZ6eHBuQW5DSDc5bHM2TVF3?oc=5"
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jMml4MFZ0YXZnRmM4S1FlWHZYTmdERnVtTkZoNElLT2kxdVpnZjFTOXZucWtKQmRvTjgxOFAzemtJN0hPSHV1cjBnYkllbHNzNm9DUXR6N2g2YXFzSmdCbk1VYnIzcFJPcWx3VnJMZw?oc=5",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd0tuTFBRTjVnVG5XLV9xSFNKZzRWLTlDNmh4MXNFOC1lTkNHTWFZRDZ4ZTFieldvMTFuXzJlTVY1ZTduWkFwQ0pfdktOV3ZyMVctaHBwQURqSTdoY2NfeUh2S1RoOUkwMmFXc28zbHBxRTRSemRLZ3hlTENfMUN4NGtoSG1pSXpsc3JzZWN2WWtHUWZ5OW1CWjF1Wi1TMkxPVWlsTFBnaUh1Q1VpLWN5WDBpMmo2WkFE?oc=5",
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lcHBhdEJhSjJyRnI2bUtubnBxZklvRDdpSE5udkpTbDBWSlctV2xtZjlHVFQtckJBNTVsVnE3aXlBN2xSX1NrRFR2bS12ZzZUNE81ZU5TMGlJdzNteVBlTkJJRElzcnJLYnRreEF4LW94XzlpZUl1NtIBeEFVX3lxTE5OS2dDaFE5cGxmamdIT0RZSHBtYzJEemI4RElXelptNzJFNEZZTVdBUEpUdHNNdzZTYWlkeThRN1dZVHZxbVFXODZNMkRDVUUyME9sZjFPT0dmQzlhZzMtbWlyRW4zdENzWlFqbExKdTN2WmNqQ2NhVQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbV9DaVp4TFlkNFVzMjdRMTRoS0lVWS1rd2JZNjJVempxaU1JaWFfZmFJTm4tMFNNRENZMHQxOUZYYlpEYXFoNWNwdHVpejNVa21QSUFpSHE2eWtjbkU5bEZsVlNkbDEwNTJEUWlsYkp5NFhZNmpGMWJadk15VkxMdnJkejlNS0Rw?oc=5",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdEtTdU0xdkUwX2xCclV1TzhsOXh5bzB0bFFSOXY4bkxVYkhiTTZuOGN5Zkg2bUNnTmRSMDVTSEMyMnc4dFVCd0hKTVFGZUtMaUo1SDV0aFpCc2hvX1p3b3FBY3ZEWjhnYzNWaWxMSks4ZlRvN21CeFEzMUpQbmQ4ai1TZ1pHSFhoejBXX1JTNGZvUWFhVHNmeDRqZFBlUHRqcWdzSWV5UW5EV3loam5J0gG3AUFVX3lxTF",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1BlWWxRUEp3SFF3TWhZbmpNWGVqYTU2TThTalVCQTVyUE5NR2JZaGFONUxmaXRnS1FuLWZRWFlkM0NFM0VXYTFqeWROMWJsLUh4Z1JKaFpVODhoTjJQdi13NUJkX0d3LTAxRXhQQm9mOVhiNWt3WUhTUFNkcjNCMW0yUG9Nb1hGcFBMa0tsVXJmOVV3ZEw5Ymt5bGY5QQ?oc=5",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXRJWk42SGotbHVKNmRNMFZfZkhJRDhyQ251MVdhLW1aLXBkRkFjSFZFa2dvZW5SVkpueHYzZXVTRW1rT3JVaWg3Z3B0MkpJZXBFSkJLLWliS0dPRko0Ml9vRV9pYW5hYXdhajFEcmNSa2lEVmt3a2ppQWZrYUVKSlJ1bkhaaEhId08zeFRXaFVNQ19obXo4M3I2VXF3djNP?oc=5",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjBuRVNiSEM0UEF1TWh3TlZCajRWN3JNNktXbWRackhhVzFDSWw1Z2VuandvV3VRZWgxd1diaFJrWVNaYkNySWNEZ2hRQi1kQk9hNEVJcTFURjQ1UjROUnNRb3VYN05VYTVHd2hWd0tfdWhWMU8zSkxCLUQzNjZSaHdMMmppd2M4QXdDOVpMOGZGQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YZUdmb1ZzSFUwUzZONW5wS0hMWXd4clJRd1FXeG8tT1Z1dUNaR3hJRmg5NnBBSjc0MXFlVHBLQTgzbk1vYU0xQWlMd0dnZWpURnVnWDRzYzliczdNTzVTSDZwTWU3QdIBa0FVX3lxTFBLUkFBRHkxQmU0ejhYOVBUS0FhR2ZYRnpPZmFDSndmNEJDQV9EazhaeGFIdlFJakkyaVpSV005RFVTbTRpeEZJUWNIZ0pZTW1LTmdOa3ItMGFrbVp0MEk4eWRTaVNLTEFCVVB3?oc=5",
+      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdk9xb21sTU10clZKWEtKZDlLWEYxZUhaMTBuaFdEV3BGTTVKMFZ1LVZuTk5MZUliVUxpb25uejdDR2VoUWhaSG8yd0RhUWdLSUJzdjFCT1NobXp0RmRHbWVXdUF4aFFCVU9PVWN4eU9DQVVINkxYMkY3YVh3RHFfWGdFYWFEYzlpdFVYS3YxTXc0OGx4YlZ6OEUyS2wteC01U19OdEpkdXVRRkpVZ1AwMFlFX2FvZ09mbTVEazkwaU1BdU1tVXhaSmV6ZFRVdlB0VWZfV1pZVXR6ems?oc=5",
+      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWWxkcFVZWlk2Smt3NzA1Slc4N09RT0U0Sk52cG8tZ3pSU1FrbGJMLWtIWndiSk0yWDdfTldhQmUzdUJ5azNnTk9hbzFjN3F0OHZ0TWVMLUJfaXF4VXZnNkZNQTRkOHRHLXVQZ2lnNUQ2dUdVa1IzT1dWVWRSTE80Yk1VbzlBSFp4NXNya2IxUXZObExuUVVIbFFyWlVVeVJCaWk0YlotcW9IVnVQbFhMNkNjU015MVZGMUxkNXVMREhKU1A0ckhHdVNPR2M3S0Jtbmt3?oc=5",
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pRXlHM2dJNm51YVZwcFNYRVpKajRpc3lyNHlWbE9PLWMzaE84TG9ZaUtXN1NWdmhjdmRVRGc2aHY4anVhUTFSalJYd0VDMzVMUERGR2ZPbFROdHgyUDVnZ3d1UkZPdnNNZEpuM2swQmJSNE1QNV9ITVBxZXZhdw?oc=5",
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vbzR2MEdJbTRod19YSndLMmpYUllmVW1HaHNHNnphLUhMejVRTkxlQ0EydjdFWkdiMERYMHp5NDB1dndQRjJLTTdGd2tfeVloanVkN1hEbGtYN2VLZGpSQ09VUWJQb3VQY0FVSXMtLW02d0pjeDJiWtIBeEFVX3lxTE53RjkwM0JGQW50VVVKcWlFcjRFQ1ZhdmFnRy1nUFJpbjdWMlhKMHhoQ18wOTF6dk04M0ZJa2kxUmNOdUI4VmhNcElXSkY2MFpncnk3ZlA1emk4OTFkc2lsQ2Yya0tmNndEZk0tdG1xM1czVjlPMTF4Qw?oc=5",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxPQXJ3MXBaV2Z4Vmp3N3B2Ql9HZDVnRlZGcUwwcVRHaWdMWDZwb1lLbTdCSEFJOHoyUGg5ampoNk5kazRka3pXdDlobVVXakJFUmFUZDZKanlrRmFPQlg2M0FxeEtaYmRZNmFINk5VWEtKaERvODhkY3lIcGdHRUFnRUxWZXdFM2V3S2NVYUVwX21PbVNlOE9GMXRhdWlnQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDV2a2VsSm9PTGtqaFRNdE5jc0dtUzBsNWtaaVFpS2dudDZ2VEFRSWtlMHZmaGlZdFNBdjhjR0ZuUjRZZy1DUWdMTDk1MFpoZlFtanZ1NFFfSEp0cTUtRFFiMUxqSDY5dnJYY0ZreXA1OFVETFBHSUdXVkxqUnRLbUlscE4xV0trd0pfNHBQeURHMnJXNmVDbEZXVGdhUmU4Z2ItRDVhNk9nLW51cHkzbTdaSDJTOV9JYXNoeTRJOTRpUQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtN0xzelhSSzZlSTMxeFIwVGdHMmE0MGI4NkdBUUhWZGR5Zy1hXzQ1MFlMaXphbUQ0bExVdW9zdzhYTU5YS3NHU0l2WE9XUXNDWlRKWjJZZkJkQVU?oc=5",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHdsbmQ1MTFkd0VaQ241MU1rMEJlY3NkTU9kQ01oS0NlZU5CX1MwSVFmaTU1S0dmQmIxamxFcGQzQ2o2SjhZRGJJQ2RjV0V1cHJob1BtN3luQzBxaU9HR1RocFhtSlg1VXhidVZzZjh4TUR3Qjd2LXZkaUtfcWRYRTNxZzF5eW4yblV5aHVJUi10NHFuNlBMMEZ4am1FTmQ0dWc?oc=5",
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qV3pXaG1NckNsUkp1YmdlN0RqajluUG56blJhbUg5WDlQWTV0OXNVcDdBakdjQkxaVnpwRkozWkZXbkM5VlkzYkVRTHlUNjkwUF9RNVNNeXBTbUEycTlBVkVDMGZEaGlTYmNYS2taSXRPWktYeDNtadIBeEFVX3lxTE9TS0pIYm1BRFplUWtSOEpFQjhIWVJYR2FoQXJ4SUwtQ05jRDE1aWd5SW5Rdks5eVkydXRMTUdQeU5ZTVvRUhhTHZtLXBNd2ZKeUlLTTQ2bFE2YnktNkVGdzZFalNqQi1uOHNSRm9VWkJ4MDJ2Vm1nag?oc=5",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGdKcDU0YmZwZ3Z3RlFiTlE4c1hDV2k2elIwNDBadmlEMmxmc0xzTVQ5NDJNNHZkVGJSRjBqM1Z5N1FmR0dTclFxS0gxUlRXYlR2VGtjU2pmWkdGRWp3cG5qSEx2TThwVVBZM1djVDBXSmE5ekN2aDFuWGhRb19CdlczX09DOFFIanNzSHZTTWROZk96Nk5GMWpnV3N6SHZPN3gyQnZQajVyQTNsUWfSAbMBQVVfeXFMT3l5bFg5WTdGdmtiMEQ1T1plMDdZQmdIeHdqYXJLa0RmZVcwZEx2aGZBejdzUmtlZ29yOFZlcVJYUUQ5Q2J5UE85dmVUTnhNa2gtMV9iWktYakZ5OHRNYTM0RXpEbncwUkxkZ2NxcnBDSVQ1LTBndnBKSkZjXzlMQWczdWFZRjd1V25OX0prX1VaZmFaU0dZdjVoWHRDaU1PX1RTdTYybVItcDBRbndoSnVCWDQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUVhsQTdNTUFfMTJGcjFZUVFWaUVnQXNETGNFYVpiODFCMTBGc1F4c0pEaXdia0dySVdCSFk5cmlFQk81Z1JxLTV0ZFJvOVNYQUF5elZ3N1dyUVhUUmlZcU1lSmkwNjBPcS1ZYWFSR3k4SEJNS3lOdXVuZ3NJMW1iajkxRGgzQ0Nlb29XT0h6d1JRNUdJWTMxWGRCSVpvOXFJR1JB0gGoAUFVX3lxTE1uYV9LOEs2eFliMy1zXy03ZzZGeWZZb3QtdTh2ZzY0ek9SNDZSNU1nc29zNXMwNjNjS2lna3R3QlVqN1JndTZnODR6RlhnZWlrbk1LaEdMbjFRQTBiOGQ1ZjZaMTNjUTVfNUUxdnhNaFVoVjVYcUJ5TEJKVjlPVmYyRExtX3c3NThmd3VDSFdXT21EeF9RVXI1ZFFwLXgzM0RXeW1RaVhENA?oc=5",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUZSOEdVTzZMTXgyYkk1TUE1eXdMZTI3RC1tMWJTaVVCZUpVWGNMSFc5SmNXeG9CdjhocE9QVWg0Wm5BSEZ2Q1Z5Wm1Md2lVUWtSYWdFRG5xUnNtWnFaakVENDhxZHB5bFFEdlFWQkZBZW1ZU0VpdnY5MTBfVHZBZjJ1ZTZHeVVqNWx0aHp2UGt2Y3loT0gxWTZ4aE9rLWpXZUJV0gGrAUFVX3lxTE9mQnJGV0R5UFlWU19ZUzlNTWo4TXM0dnAyLTRuMGdxWk5SVWtpZko0OVAwdmVjSmZGQ09NaTc1QU9ZdGlhV3lrYWk1YUxCTkotVzJPbGhLem4yWldIV1lpQ0lKRFJPQ1JFTzRpdWhHR25OUzJLVzlOMWtfVDJMYzZyWDhMd0dDT21FV1cwRG9VQU42ZV9zRV9TSWVNaEE3S09iZUs0SWx0WU5lSQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUhZVVZxZ2JuN09vekotQ21adS1Ba2JMbnFOckpRdTQ2N0VFeDlSQU5FWHZVR2J0OTdrMW1RckNlWVoxN0VjdWpfRjB4eFludEQ3NUI0ZWtzOUR0WTd1TDFFOW9mTWlUTk9CLXNLbUZaSmRTNDl3ZDdVRHJvZWZXODUwQTlyb09Ram5wRVdmazRtQUZCR29IMmh0WjlCYXpnVVE?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFNTYVQtdkczVHo1ZW1xT0p4MzhJRjFuVzZxbUZudHhTX2RLTzhVRzR0bkh0R1liTXJGTzdWcEdqeFNlaEJTcjlZcFNnRGk2YS1yaTlRcVJGTGRRaFVtS0VJRlBCQUFWZDR0VkhkVDdZVURFcVRuVTZqTGZNWlNmbmUyUURrNHFC?oc=5",
+      "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZDdHU3NGY0hITDFOV0xQT2JJVzhSVzRER1lTcmliNkFmOHRMVVBILXBwMV9INFZUb0lINExPS2dNeGZsczJrWEdBN1VIU1M0b2I4UnptZEg5UmREOFEzYnVPU3hSWDZONktvS0RKRXVCSUNNdVNOS3Z3eEE3ejBMRmFqb1ctWnVmazBHSmJKb1lYck1mbTBVNmRORWdhTmtPRm9FZzhKNkJ6aWRRUWNjNTJWUnpIQVRsU1J6WVRDN0o1X2w3Z3h5Z2JndHZWLTB0a1Z4a0NJY2ZybGFRYXdEamdpSkhxd3RFbDEteTJMONIB7wFBVV95cUxPNzJqaHA5VGtnaGVvZEJOWlNDRjI1aVJINVpMN20zWVVyRjg4YzYwN0g0VnZRNkI0ZW8tNDYzYTlqQll4UTRLV1F3VWdpNzdJMWpDcXF1ZU5mdWMxdUVUYTF4TFRrLXFKcUZENFpFUXlSa2Fta0FLX2xEd2w1MU9fc2NTejVId2VZRXdjRTdlSVBISVREZGp2eFQ1NEZiUmttMFNiMGN2a3NvMFRXQTlBMkUxMGFERTdVUFhUYVRqWFRSLXBVRTkwSjJhSjlzaUtCR3pWcWZHRjVJZU4xWFN2d1RfUGZsaHV5UzBNSnpqdw?oc=5",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdko5TVA3cWJCX1VaUG1NM0UxUlZXWjRlVGxHZVBwVzQ5YXZiR2lYTGlmamV3WXdQbXBMX1lnTzhUVnR2YW9pNkwtZU9WZFBkOHZxQy1YRGhFQUE0MDJfQmZtOXgxNjRwUVc3OFpjYkFFRG1lalJqc2E4QXp3RlplbFBRN2JJWDdvaWd1emxVcEhfd3pwdTJvdktuRVoxY193VFpSVERuMFlIOGhjSzNQeWVQLUR3Zw?oc=5",
+      "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQel9XWjA0M2hoV1JnSllaa1hNUFk4ZEhGbEhfTXp5ZG5xblpRWDVhZDVYZmNmLUxKOGFINmpFYVNLNlZtVEdnNDlqSzRxNTVmb2JaVlMxTngtb2NTYVdnbThhTi1yVWF1T3hjUmRjM0VZYkV2d2FQb2ZzYlFvTXROUk1oTWl3bTJOZDdvQmk0MXpPNVVKc1d2SEx2MTc3OWNkRjJlX01WZk9XUHBXQnE2Rl9TTWlhNmhMOERuT2dzOU1UcFBDdlNqX3ZiOHJlaDBkbGpfdjZkd3Z1YnFlZi1hSFNpVU9Ua0RuQjFOY2JMaGRJQ1lZVEFodXJ3?oc=5",
+      "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSFZxeUxUajVDeWdXSFpWemdsNDRHb1dtb2hIVWNPbEhKN3lkYzJFUzdVQmtjcThqa2wzMkZhMFl2VFMxNDBhd1pTd1FySHB4QTRvZFRnNWpkLWxnbHp6NXhfb3NJbGwzdU9wQ1BSdXRtWllNalMwNUNvQzM5dHVlUlg3TEp6OEkyOHd6am55S21ReGh4Ui1aeE14SWpBNE0wZmRPY1ctN2E4LXMzYWcwUmN2UEEwcUNfQ2pWNlUxTUVlNU5hRnEwU2FpUDZKRUYzVFdhZmREMzZtRVZ3ejBaRXg0eUZMSEpfY3RaUTBiV1o5Rzg?oc=5",
+      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQazQzSVg2MDJKZVBkN0xsdkFRMkFFeXFlZTRtYWJoZGxuTnJ2MzZFSWRjSUVZU3hEZzN4eHJQOFg0UkFfVDZBQmFDQ09PWTRtMTAyR3J3bFBNRHhUWTd3QjgybW9mb2R3eXhOYzRaTXdEY0dpNFJCX0FSNjJYeW1NWVFxYVN0MFB0Um05WEhnaTRRLWVVS2JaaWJ6MEtuTUJySFZFNGtqN2dZN2JjMUt4WGVLakZwcnlDenlLeVBLVjNSaXNOZU1TNG9iTjB0Qk5vLXVxb05n?oc=5",
+      "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTXM4VFhVem1tcU5uRzZGeVA0cHRacWdaLVlienkyQUtLdXhlejROeUdWVTEtTEYwczlqVUtTNDBVcTQwSzJrdURVVUpvRlZVZWRlZ0tmMXgxVHc2N3JhenRpaC05cWNtRTNoa3BwNW5QNmVrbzFEN0VPNXlqdTNkcHU0WWl2ajBlcVVBNUhkSmF0SjZacGx4Z3dJT2lrbkM5bFVlMW9fcUJ6TGttZU5NVDJLT2t5MUVBQnJGMllBNFNiYWEzajNOejNsSlpyYlgzWGh2akIybU9kYWFESXlDQkJjMENCM1M5Wm85dGtlWUo5am0ySGI0V1dHb214Z3QxN21LdFc3VQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEJjak9iYlo5WnIwRVFZZEQ3dkNWSTZqaEZNWktrRlBoNUlZc3VCaUVIQUFDM2pvWXd5UkNFbnYxcVJDQWJsWWRSZE1XMXVhbUNDYUpEWjdVaUMtNTlsUUhUUG11MHlkYkFlZVNETk5FNlBxY1ZtT2hGNDBxcnZpcUNFU3VGQldz?oc=5",
+      "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ldU5FYjFTSkJhX3RVUW82bGR1VDJ4WkFBZ0dOb25EYm1ka1ItaUI1SjlSSlRtQ2JKNkhZV0FvS3lna3FOa2tGeGRQV3FWeVhXM0l0QtIBVEFVX3lxTFBWRDhFRlExNmwzYUN2QUN2MktQUUFPYkRWbnF1RnRBWTdOVjRVN0NXWTdKQzZuU1pnU2NqVGQyTVFSbnRVbnVaZ05hUTI2RmpZb01vcQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiqANBVV95cUxPdENUUDNqYWpFT3BQRmp1MGxxd1FNMnRfTzByRDBYc0Y3NXdVNlN5NWNsczFyT1B3OWt4YUVQdnFRcG5lenZySmxQckdac2V3SjVyN3A2NGQ2M0dmY3Nxald0WG8zdGdmeEgwSVZaaHhGa3hWNFdaRVNveGJZZ0hVWXFURC1qdUQxQjZRS3BhdXZDWlcwbUwyM3RxdE8xbGM5aFNaQVRuWGQzdy1tZWtRQVFSSHN4R0EzRmRTeENNNGk5eU52NDdxRGg2cG16NmFQMTN6OTU3QXFmU01GU2xXdDJ3aFBZZ0hHUUktU1YtTTdiWDRWOE13V0sxVE9RenF1T3Q5NjhBMmxvOWI4RVhieWdlbnY0TzhNTXhxcEp3Z1d5X1BPc0RORVMtaldrV1VDR0J3bWFLci1NYWd6Y2hwZVhTd2dEQVk4YzB4TDVPRGc4d0poODVUeV8tcVhsU2RiX2NRdElVZWhZc1RTVnZrMUJmUlU0RmFKODhHaTJ2OE5KTTNCdXppTlF3VzJRVVFobVNKX2xCN05aWGd5X3lEWmdBOGJuRXE2?oc=5",
+      "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93NWs3Tm50LXVKOEp0YTVuN0MxTlRHa3JtbXNWVlVWT1Q4MEtVSm9JUHdrVHQ3dW4yR29tY3JCTnA4VTdoYkZOVURhOGRZMDJ4UjR5eUhibw?oc=5",
+      "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fa2FkdDdVRVM3VDJYVk1PN21VMU81cW1tN0VpTG8zYzJwU2h3THV1Z2ZBTGxIb1YxVGpqT1JNYm1meDF6WXFxa1JWSQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQeDNwQnpsa1VTSnIwSzFUN3RRdi1hZjBxdFptSU5pTlFtbU5PM3ZWb0IwRExSTUlFOWJsbmlyMnpadWt3UVFUVUtXQWw1M0dxMTJj?oc=5",
+      "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbnZGNGpHN2d4azlwZjA4N3RQM1JCVktMd1N6VGJBQ20ya2V5QjNjcTNocjg5Rmg0ZjAtazYzQzhsU1d0TjFERnNhenVQd1JJS2hBcDlhdXI3MUNjSGk5cVhvUG0yWGJfREk3M1VldkhhZC0yZHgwSDNBX3lZQl9xUGtnbkxBeHA3N0FvS3cxVXVmcEdWVkVSakxSd1lLbDBxSmlRRTR5RWFGT3M5enh0dDYxcEpMcUlka09OakRNQzFINWxuaFBTREpWbWR0RERyTGtIdlpUdU81ZUE?oc=5"
     ]
   },
   {
     "location": "Green flood alert in United States",
-    "adm1_code": "USA-3540",
+    "adm1_code": "USA-3523",
     "country": "United States of America",
     "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "US-VT",
-    "ne_admin1_name": "Vermont",
+    "ne_iso_3166_2": "US-NV",
+    "ne_admin1_name": "Nevada",
     "sources": [
       "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
     ]
   },
   {
     "location": "Green flood alert in United States",
-    "adm1_code": "USA-3558",
+    "adm1_code": "USA-3525",
     "country": "United States of America",
     "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "US-NJ",
-    "ne_admin1_name": "New Jersey",
+    "ne_iso_3166_2": "US-OR",
+    "ne_admin1_name": "Oregon",
     "sources": [
       "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
-    ]
-  },
-  {
-    "location": "Green flood alert in United States",
-    "adm1_code": "USA-3559",
-    "country": "United States of America",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "US-NY",
-    "ne_admin1_name": "New York",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
-    ]
-  },
-  {
-    "location": "Green flood alert in United States",
-    "adm1_code": "USA-3561",
-    "country": "United States of America",
-    "source_url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290",
-    "ne_iso_3166_2": "US-ME",
-    "ne_admin1_name": "Maine",
-    "sources": [
-      "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104290"
-    ]
-  },
-  {
-    "location": "Dalat, Lam Dong, Vietnam",
-    "adm1_code": "VNM-480",
-    "country": "Vietnam",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Z4cjdmMTd2eHZrcEJGQjFnRUdKVWlEWG95RW1iOVA2X2FlbUlkQWtzcU80bGMyOVE0OFB2UjNfRGZkTlAzSDRfUXBiVVRzN25EMWxTcWpwNUhxRmlKaWZNNkQxS2hPVDhYbkY5MTYtcFBRMzZTbWxFZ3NQRGVLRjlmTGZSNVRM?oc=5",
-    "ne_iso_3166_2": "VN-35",
-    "ne_admin1_name": "Lâm Đồng",
-    "sources": [
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3Z4cjdmMTd2eHZrcEJGQjFnRUdKVWlEWG95RW1iOVA2X2FlbUlkQWtzcU80bGMyOVE0OFB2UjNfRGZkTlAzSDRfUXBiVVRzN25EMWxTcWpwNUhxRmlKaWZNNkQxS2hPVDhYbkY5MTYtcFBRMzZTbWxFZ3NQRGVLRjlmTGZSNVRM?oc=5"
     ]
   }
 ]

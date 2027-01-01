@@ -551,5 +551,320 @@
       31.2357257,
       30.0443879
     ]
+  },
+  "orange county, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.8722311,
+      33.750631
+    ]
+  },
+  "camarillo, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -119.0383541,
+      34.2176371
+    ]
+  },
+  "somerset levels, england, united kingdom": {
+    "type": "Point",
+    "coordinates": [
+      -2.87628,
+      51.3722269
+    ]
+  },
+  "newcastle, new south wales, australia": {
+    "type": "Point",
+    "coordinates": [
+      151.7795348,
+      -32.9192953
+    ]
+  },
+  "wellington, new zealand": {
+    "type": "Point",
+    "coordinates": [
+      174.7772114,
+      -41.2887953
+    ]
+  },
+  "porirua, new zealand": {
+    "type": "Point",
+    "coordinates": [
+      174.8397824,
+      -41.1354217
+    ]
+  },
+  "kapiti, new zealand": {
+    "type": "Point",
+    "coordinates": [
+      170.0201251,
+      -46.0680144
+    ]
+  },
+  "santa margarita, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -120.609057,
+      35.3899734
+    ]
+  },
+  "bhotekoshi, nepal": {
+    "type": "Point",
+    "coordinates": [
+      85.9058163,
+      27.932976
+    ]
+  },
+  "manabi, ecuador": {
+    "type": "Point",
+    "coordinates": [
+      -80.0612131,
+      -0.7588025
+    ]
+  },
+  "huancayo, peru": {
+    "type": "Point",
+    "coordinates": [
+      -75.2100953,
+      -12.068098
+    ]
+  },
+  "pariacoto, ancash, peru": {
+    "type": "Point",
+    "coordinates": [
+      -77.89055,
+      -9.5592582
+    ]
+  },
+  "santa margarita, piura, peru": {
+    "type": "Point",
+    "coordinates": [
+      -80.6618338,
+      -5.1666705
+    ]
+  },
+  "pozuzo, peru": {
+    "type": "Point",
+    "coordinates": [
+      -75.5507493,
+      -10.0689006
+    ]
+  },
+  "tumbes, peru": {
+    "type": "Point",
+    "coordinates": [
+      -80.5,
+      -3.833333
+    ]
+  },
+  "chicla, peru": {
+    "type": "Point",
+    "coordinates": [
+      -76.2686321,
+      -11.7050118
+    ]
+  },
+  "manoel viana, rio grande do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -55.484112,
+      -29.585935
+    ]
+  },
+  "rio grande do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -53.7680577,
+      -29.8425284
+    ]
+  },
+  "uberlandia, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -48.3160054,
+      -19.0045051
+    ]
+  },
+  "quarai, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -56.4526576,
+      -30.3818093
+    ]
+  },
+  "cuiaba, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -56.0457606,
+      -15.4105939
+    ]
+  },
+  "nioaque, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -55.8283423,
+      -21.1605528
+    ]
+  },
+  "fatima do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -54.516698,
+      -22.3750499
+    ]
+  },
+  "itahum, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -55.349606,
+      -22.0854362
+    ]
+  },
+  "gironde, france": {
+    "type": "Point",
+    "coordinates": [
+      -0.6046439,
+      44.8839021
+    ]
+  },
+  "perigueux, dordogne, france": {
+    "type": "Point",
+    "coordinates": [
+      0.7160392,
+      45.1840214
+    ]
+  },
+  "herault, france": {
+    "type": "Point",
+    "coordinates": [
+      3.3553309,
+      43.591422
+    ]
+  },
+  "cilegon, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      106.0537688,
+      -6.017389
+    ]
+  },
+  "east aceh, aceh, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      117.4836091,
+      0.1254458
+    ]
+  },
+  "bekasi, west java, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      106.9945444,
+      -6.2349858
+    ]
+  },
+  "pangenan, cirebon, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      108.6845592,
+      -6.8084777
+    ]
+  },
+  "singkawang, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      108.9889657,
+      0.9069861
+    ]
+  },
+  "batu, east java, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      112.5269482,
+      -7.8711667
+    ]
+  },
+  "bima, west nusa tenggara, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      118.762474,
+      -8.5647631
+    ]
+  },
+  "cirebon, west java, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      108.5608483,
+      -6.7137044
+    ]
+  },
+  "sidoarjo, east java, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      112.6593869,
+      -7.4539769
+    ]
+  },
+  "parimo, central sulawesi, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      120.1728709,
+      -0.807302
+    ]
+  },
+  "parigi moutong, central sulawesi, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      119.9599311,
+      -0.2383605
+    ]
+  },
+  "southern california, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -118.2062682,
+      33.9510011
+    ]
+  },
+  "upper franconia, bavaria, germany": {
+    "type": "Point",
+    "coordinates": [
+      11.5455373,
+      50.0551526
+    ]
+  },
+  "kronach, bavaria, germany": {
+    "type": "Point",
+    "coordinates": [
+      11.3132063,
+      50.2484128
+    ]
+  },
+  "deir ez-zor, syria": {
+    "type": "Point",
+    "coordinates": [
+      40.1499999,
+      35.3333335
+    ]
+  },
+  "chiba prefecture, japan": {
+    "type": "Point",
+    "coordinates": [
+      140.2647303,
+      35.549399
+    ]
+  },
+  "bangkok, thailand": {
+    "type": "Point",
+    "coordinates": [
+      100.4935089,
+      13.7524938
+    ]
+  },
+  "san jose, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -121.890591,
+      37.3361663
+    ]
   }
 }
