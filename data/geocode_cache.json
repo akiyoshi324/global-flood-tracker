@@ -866,5 +866,495 @@
       -121.890591,
       37.3361663
     ]
+  },
+  "victorville, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.2911565,
+      34.5361067
+    ]
+  },
+  "hesperia, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.3035971,
+      34.4216656
+    ]
+  },
+  "redlands, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.1827445,
+      34.0550328
+    ]
+  },
+  "san diego, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.1638284,
+      32.7157062
+    ]
+  },
+  "san bernardino county, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -116.0833144,
+      34.8253019
+    ]
+  },
+  "barstow, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.0244313,
+      34.8986215
+    ]
+  },
+  "riverside, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.3730926,
+      33.9732079
+    ]
+  },
+  "nepal and tibet": {
+    "type": "Point",
+    "coordinates": [
+      85.3121881,
+      27.7121253
+    ]
+  },
+  "bexhill, east sussex, united kingdom": {
+    "type": "Point",
+    "coordinates": [
+      0.4709063,
+      50.8419553
+    ]
+  },
+  "san diego county, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -116.7706277,
+      32.9637838
+    ]
+  },
+  "sulawesi, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      120.2948856,
+      -1.9758004
+    ]
+  },
+  "inyo county, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.4074712,
+      36.5595325
+    ]
+  },
+  "gulf country, queensland, australia": {
+    "type": "Point",
+    "coordinates": [
+      140.8367609,
+      -17.4890902
+    ]
+  },
+  "port stephens, new south wales, australia": {
+    "type": "Point",
+    "coordinates": [
+      151.9380101,
+      -32.728465
+    ]
+  },
+  "queensland, australia": {
+    "type": "Point",
+    "coordinates": [
+      144.5844903,
+      -22.1646782
+    ]
+  },
+  "claremont, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -117.7197785,
+      34.0966764
+    ]
+  },
+  "pasadena, california, united states": {
+    "type": "Point",
+    "coordinates": [
+      -118.144155,
+      34.1476507
+    ]
+  },
+  "galicia, spain": {
+    "type": "Point",
+    "coordinates": [
+      -7.863112,
+      42.61946
+    ]
+  },
+  "tijuana, baja california, mexico": {
+    "type": "Point",
+    "coordinates": [
+      -117.0371232,
+      32.5364775
+    ]
+  },
+  "catoira, galicia, spain": {
+    "type": "Point",
+    "coordinates": [
+      -8.703449,
+      42.6583215
+    ]
+  },
+  "monobamba, junin, peru": {
+    "type": "Point",
+    "coordinates": [
+      -75.3266935,
+      -11.3607901
+    ]
+  },
+  "cajatambo, lima, peru": {
+    "type": "Point",
+    "coordinates": [
+      -77.0013733,
+      -10.5458574
+    ]
+  },
+  "cusco, peru": {
+    "type": "Point",
+    "coordinates": [
+      -71.9785356,
+      -13.5170887
+    ]
+  },
+  "huarmey, ancash, peru": {
+    "type": "Point",
+    "coordinates": [
+      -77.9718798,
+      -10.0643674
+    ]
+  },
+  "machu picchu, peru": {
+    "type": "Point",
+    "coordinates": [
+      -72.5450094,
+      -13.164341
+    ]
+  },
+  "cajatambo, peru": {
+    "type": "Point",
+    "coordinates": [
+      -77.0013733,
+      -10.5458574
+    ]
+  },
+  "cahua, lima, peru": {
+    "type": "Point",
+    "coordinates": [
+      -77.3354878,
+      -10.5972872
+    ]
+  },
+  "chanchamayo, junin, peru": {
+    "type": "Point",
+    "coordinates": [
+      -75.0892243,
+      -11.0147253
+    ]
+  },
+  "cachoeira do sul, rio grande do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -52.8901686,
+      -30.0482234
+    ]
+  },
+  "campo grande, mato grosso do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -54.6162947,
+      -20.4640173
+    ]
+  },
+  "ponta pora, mato grosso do sul, brazil": {
+    "type": "Point",
+    "coordinates": [
+      -55.5295324,
+      -22.1991227
+    ]
+  },
+  "lot, france": {
+    "type": "Point",
+    "coordinates": [
+      1.6657742,
+      44.6249918
+    ]
+  },
+  "south-west france": {
+    "type": "Point",
+    "coordinates": [
+      -1.4280986,
+      43.6591448
+    ]
+  },
+  "landes, france": {
+    "type": "Point",
+    "coordinates": [
+      -0.6433872,
+      44.0099695
+    ]
+  },
+  "criel-sur-mer, france": {
+    "type": "Point",
+    "coordinates": [
+      1.3139444,
+      50.0160928
+    ]
+  },
+  "lege-cap-ferret, gironde, france": {
+    "type": "Point",
+    "coordinates": [
+      -1.1472098,
+      44.7951052
+    ]
+  },
+  "bordeaux, france": {
+    "type": "Point",
+    "coordinates": [
+      -0.5800364,
+      44.841225
+    ]
+  },
+  "pas-de-calais, france": {
+    "type": "Point",
+    "coordinates": [
+      2.2580078,
+      50.5144061
+    ]
+  },
+  "pays de caux, france": {
+    "type": "Point",
+    "coordinates": [
+      0.6079458,
+      49.6679567
+    ]
+  },
+  "montreuillois, france": {
+    "type": "Point",
+    "coordinates": [
+      1.68651,
+      50.4633451
+    ]
+  },
+  "abbeville, france": {
+    "type": "Point",
+    "coordinates": [
+      1.8337029,
+      50.1060835
+    ]
+  },
+  "batanghari watershed, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      102.4331438,
+      -1.3837137
+    ]
+  },
+  "parigi moutong, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      119.9599311,
+      -0.2383605
+    ]
+  },
+  "pamekasan, east java, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      113.5003939,
+      -7.0708133
+    ]
+  },
+  "agam, west sumatra, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      100.1700311,
+      -0.2547205
+    ]
+  },
+  "malang, east java, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      112.6340265,
+      -7.9771308
+    ]
+  },
+  "luwu, south sulawesi, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      120.2214481,
+      -3.347955
+    ]
+  },
+  "caserta, campania, italy": {
+    "type": "Point",
+    "coordinates": [
+      14.1168624,
+      41.2035193
+    ]
+  },
+  "ruhrgebiet, north rhine-westphalia, germany": {
+    "type": "Point",
+    "coordinates": [
+      7.1439356,
+      51.5173864
+    ]
+  },
+  "lubeck bay, schleswig-holstein, germany": {
+    "type": "Point",
+    "coordinates": [
+      10.9715186,
+      54.0775743
+    ]
+  },
+  "wittenberge, brandenburg, germany": {
+    "type": "Point",
+    "coordinates": [
+      11.7374296,
+      53.0112877
+    ]
+  },
+  "dortmund, north rhine-westphalia, germany": {
+    "type": "Point",
+    "coordinates": [
+      7.4652789,
+      51.5142273
+    ]
+  },
+  "schwerte, north rhine-westphalia, germany": {
+    "type": "Point",
+    "coordinates": [
+      7.5674652,
+      51.445525
+    ]
+  },
+  "saarland, germany": {
+    "type": "Point",
+    "coordinates": [
+      6.9537369,
+      49.3841872
+    ]
+  },
+  "markischer kreis, north rhine-westphalia, germany": {
+    "type": "Point",
+    "coordinates": [
+      7.7274266,
+      51.2734858
+    ]
+  },
+  "kinzig, hesse, germany": {
+    "type": "Point",
+    "coordinates": [
+      9.278494,
+      50.2337466
+    ]
+  },
+  "lahn, hesse, germany": {
+    "type": "Point",
+    "coordinates": [
+      8.335657,
+      50.5509029
+    ]
+  },
+  "unna, north rhine-westphalia, germany": {
+    "type": "Point",
+    "coordinates": [
+      7.689014,
+      51.5348835
+    ]
+  },
+  "rhein-sieg-kreis, north rhine-westphalia, germany": {
+    "type": "Point",
+    "coordinates": [
+      7.3813038,
+      50.7527986
+    ]
+  },
+  "vogelsbergkreis, hesse, germany": {
+    "type": "Point",
+    "coordinates": [
+      9.258772,
+      50.6412263
+    ]
+  },
+  "bad kreuznach, rhineland-palatinate, germany": {
+    "type": "Point",
+    "coordinates": [
+      7.9125221,
+      49.8153468
+    ]
+  },
+  "central sulawesi, indonesia": {
+    "type": "Point",
+    "coordinates": [
+      120.8088555,
+      -1.6937786
+    ]
+  },
+  "southern germany": {
+    "type": "Point",
+    "coordinates": [
+      11.6713289,
+      48.2596273
+    ]
+  },
+  "san vicente, ecuador": {
+    "type": "Point",
+    "coordinates": [
+      -80.3761409,
+      -0.4373946
+    ]
+  },
+  "chiba, japan": {
+    "type": "Point",
+    "coordinates": [
+      140.2647303,
+      35.549399
+    ]
+  },
+  "san vicente, manabi, ecuador": {
+    "type": "Point",
+    "coordinates": [
+      -80.3761409,
+      -0.4373946
+    ]
+  },
+  "satun, thailand": {
+    "type": "Point",
+    "coordinates": [
+      99.9615397,
+      7.0366682
+    ]
+  },
+  "ha tinh, vietnam": {
+    "type": "Point",
+    "coordinates": [
+      105.897779,
+      18.3428502
+    ]
+  },
+  "northern vietnam": {
+    "type": "Point",
+    "coordinates": [
+      105.7790869,
+      21.0482897
+    ]
+  },
+  "hanoi, vietnam": {
+    "type": "Point",
+    "coordinates": [
+      105.854041,
+      21.0283334
+    ]
   }
 }
